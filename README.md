@@ -623,7 +623,7 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Agent skill for Claude Code, Codex, Cursor and Gemini CLI
   - Free plan with 25 sites
 
-- [Sandscale](https://sandscale.dev/) - Firecracker microVM sandboxes and cloud workspaces for AI coding agents.
+- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
   - One microVM per agent run
   - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
   - Policy controls, approvals and an audit log
