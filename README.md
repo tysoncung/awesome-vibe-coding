@@ -668,6 +668,9 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - One POST or MCP tool call returns a shareable HTTPS link; no signup or API key
   - Remote MCP server (`https://brewpage.app/mcp`), OpenAPI spec, GitHub Action and agent skill
   - Owner token to update or delete; links expire after up to 30 days (90 with a free account)
+- [DropTheHassle](https://dropthehassle.com) - Deploys a site or web app from an MCP client or CLI to a free HTTPS link or a .com domain, with no DNS setup.
+  - First deploy works without an account and returns a claim link
+  - Checks domain availability and attaches a domain already on the account; no tool can buy anything
 
 ## Database & SQL AI Tools
 
