@@ -1082,6 +1082,10 @@ Direct access to LLMs for building custom coding tools.
   - Integrity pinning and quarantine for installed skills
   - JSON/SARIF output and exit codes for CI gating
   - Static analysis only, so a clean scan is not a guarantee; Apache-2.0, free
+- [VibePreflight](https://vibepreflight.com/gh) - Free live-site check for vibe-coded apps: leaked keys in JS, exposed `.env`/`.git`, and Supabase tables readable while logged out, plus a Cursor/Claude Code guardrail pack.
+  - Free outside check (no signup)
+  - Copy-paste fix prompts per finding
+  - Optional paid repo report and Pro Pack hooks
 
 ### Privacy-First Alternatives
 
