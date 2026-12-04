@@ -676,6 +676,11 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
 - [DropTheHassle](https://dropthehassle.com) - Deploys a site or web app from an MCP client or CLI to a free HTTPS link or a .com domain, with no DNS setup.
   - First deploy works without an account and returns a claim link
   - Checks domain availability and attaches a domain already on the account; no tool can buy anything
+- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+  - One microVM per agent run
+  - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
+  - Policy controls, approvals and an audit log
+  - Free plan; Pro $25/mo billed monthly
 
 ## Database & SQL AI Tools
 
