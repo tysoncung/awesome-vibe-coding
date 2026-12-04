@@ -468,6 +468,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Claude Code plugin and agent skill, plus a hosted MCP endpoint for any MCP client
   - Your spoken answer comes back to the agent as text
   - iPhone and Android app, 3-day free trial then a paid subscription
+- [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) - Hooks that stop coding agents from running destructive shell commands.
+  - PreToolUse hooks for Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor and opencode
+  - Blocks `rm -rf` through an empty variable, `pkill` of other sessions, and `git add -A` of another session's edits
+  - Each block tells the agent the safe command to use instead
+  - MIT licensed, zero dependencies
 
 ## Browser Automation & UI Agents
 
