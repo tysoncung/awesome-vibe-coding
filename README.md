@@ -1091,6 +1091,10 @@ Direct access to LLMs for building custom coding tools.
   - Free outside check (no signup)
   - Copy-paste fix prompts per finding
   - Optional paid repo report and Pro Pack hooks
+- [VibeLocked LeakCheck](https://vibelocked.com/leakcheck/) - Free read only scanner for apps built with AI coding tools.
+  - Live URL check for leaked keys, open Supabase tables, and exposed `.env`, `.git`, and source maps
+  - Free GitHub Action that fails the build on leaked keys
+  - One preview scan needs no account
 
 ### Privacy-First Alternatives
 
