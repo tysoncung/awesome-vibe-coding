@@ -408,6 +408,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Dedicated cloud development VMs with PHP, Python, and Node.js runtime options
   - Git-based source editing and project-dependent GitHub export
   - Free personal-use plan; Pro from $20/mo, with AI usage, VM hosting, and template fees charged separately
+- [Ginta](https://ginta.app/) - AI website builder for small businesses.
+  - Describe the business in chat and get a live website in a minute or two
+  - Built-in contact forms, bookings, an online shop (Stripe) and a blog
+  - Remote MCP server (OAuth) so Claude, ChatGPT and Claude Code can build, publish and edit sites
+  - Free plan; paid plans add custom domains
 
 - [Devin](https://devin.ai/) - Cognition's autonomous AI software engineer.
   - Completes entire tasks with its own terminal and browser
