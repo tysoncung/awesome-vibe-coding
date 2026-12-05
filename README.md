@@ -413,6 +413,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Built-in contact forms, bookings, an online shop (Stripe) and a blog
   - Remote MCP server (OAuth) so Claude, ChatGPT and Claude Code can build, publish and edit sites
   - Free plan; paid plans add custom domains
+- [Greta](https://greta.sh/) - AI app and website builder.
+  - Describe an app in chat to get a frontend, backend and database
+  - Hosting and one-click deploys included
+  - Optional self-growing marketing site that publishes new SEO pages on a schedule
+  - Free plan with daily credits; paid plans from $20/mo
 
 - [Devin](https://devin.ai/) - Cognition's autonomous AI software engineer.
   - Completes entire tasks with its own terminal and browser
