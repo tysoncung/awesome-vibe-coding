@@ -682,6 +682,10 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
   - Policy controls, approvals and an audit log
   - Free plan; Pro $25/mo billed monthly
+- [OmniForge VibeShield & Checklist](https://github.com/zColdWater/vibe-security-checklist) - Pre-launch security guardrails, MCP server, and passive 116-check live scanner for AI-built web apps.
+  - MIT `.cursor/rules/security.mdc` guardrails, 8 hardened deployment/RLS templates, and a zero-dependency local bundle secret scanner
+  - Free passive live scanner (`https://vibe-checker.appwrite.network`) and zero-install `curl --fail-below` CI verification gate
+  - Read-only MCP server (`zColdWater/mcp-launch-audit`) exposing security, email DNS, and AI search checks to Claude Code and Cursor
 
 ## Database & SQL AI Tools
 
