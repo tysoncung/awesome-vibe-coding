@@ -278,9 +278,9 @@ The future of coding is here - AI assistants that understand context, generate c
   - MIT licensed; install via npm as @yylo/cli
 
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run below the harness, then replays it offline from the recording.
-  - `orca record claude` wraps the agent unmodified; nothing is installed into the agent
-  - `orca replay last` re-runs the session against the recording — no network, no tokens, no charge
-  - `orca replay last --from 4 --model <other>` re-runs it from a chosen step on a different model, conversation prefix held fixed
+  - Run `orca record claude` to wrap the agent unmodified; nothing is installed into the agent
+  - Run `orca replay last` to re-run the session against the recording — no network, no tokens, no charge
+  - Run `orca replay last --from 4 --model <other>` to re-run it from a chosen step on a different model, conversation prefix held fixed
   - Agent-agnostic: Claude Code, Codex, the Agents SDK, the AI SDK
   - Apache-2.0, Node 20+; install via npm as orcareplay (the command is `orca`)
 
@@ -357,7 +357,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Rename, move, and safe-delete refactors with cross-file references
   - MIT licensed
 
-- [ContextStream](https://contextstream.io) - Shared project context MCP for Cursor, Claude Code, Codex, and Grok. Intelligence isn’t the bottleneck. Context is.
+- [ContextStream](https://contextstream.io) - Shared project context MCP for Cursor, Claude Code, Codex, and Grok.
   - Hosted MCP: https://mcp.contextstream.io/mcp
   - OSS server: https://github.com/contextstream/mcp-server
 
@@ -575,7 +575,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Bugbot rules
   - 14-day free trial, then paid
 
-- [Ponder](https://github.com/Quinnod345/ponder) - Zero-dependency cognitive verification CLI and agent skill that enforces an 8-stage deliberation protocol and a mathematical convergence gate for code reviews.
+- [Ponder](https://github.com/Quinnod345/ponder) - Zero-dependency CLI and agent skill that makes a coding agent review its own work in stages and blocks completion until the review settles.
   - Evaluates work units across 4 adversarial lenses (`skeptic`, `builder`, `dreamer`, `empath`) with an append-only ledger in `.ponder/sessions/`
   - Requires 100% unit coverage and bounded novelty and churn before `ponder verify` exits 0
   - Works with Claude Code, Cursor, Codex, and OpenClaw (`npx @quinnod345/ponder`, `pip install ponder-cli`)
@@ -583,7 +583,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 
 ## AI Debugging & Error Fixing
 
-- [Runheed](https://runheed.com/?ref=awesome-vibe-coding) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
+- [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
 - [Pieces for Developers](https://pieces.app/) - AI coding workflow tool.
   - Save and share snippets
   - Context awareness
@@ -708,10 +708,6 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
   - Policy controls, approvals and an audit log
   - Free plan; Pro $25/mo billed monthly
-- [OmniForge VibeShield & Checklist](https://github.com/zColdWater/vibe-security-checklist) - Pre-launch security guardrails, MCP server, and passive 116-check live scanner for AI-built web apps.
-  - MIT `.cursor/rules/security.mdc` guardrails, 8 hardened deployment/RLS templates, and a zero-dependency local bundle secret scanner
-  - Free passive live scanner (`https://vibe-checker.appwrite.network`) and zero-install `curl --fail-below` CI verification gate
-  - Read-only MCP server (`zColdWater/mcp-launch-audit`) exposing security, email DNS, and AI search checks to Claude Code and Cursor
 
 ## Database & SQL AI Tools
 
@@ -751,7 +747,7 @@ AI assistants for database queries, schema design, and data analysis.
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
 - [Notion AI](https://www.notion.so/product/ai) - Docs with AI.
-- [Taskhold](https://taskhold.com/?ref=awesome-vibe-coding) - Hosted task list shared with Claude Code, Cursor and Codex over MCP; agents plan steps, report live progress and ask when stuck. Paid, 7-day trial.
+- [Taskhold](https://taskhold.com/) - Hosted task list shared with Claude Code, Cursor and Codex over MCP; agents plan steps, report live progress and ask when stuck. Paid, 7-day trial.
 
 ### Git & Version Control
 
@@ -1132,6 +1128,10 @@ Direct access to LLMs for building custom coding tools.
   - Live URL check for leaked keys, open Supabase tables, and exposed `.env`, `.git`, and source maps
   - Free GitHub Action that fails the build on leaked keys
   - One preview scan needs no account
+- [OmniForge VibeShield & Checklist](https://github.com/zColdWater/vibe-security-checklist) - Pre-launch security guardrails, MCP server, and passive 116-check live scanner for AI-built web apps.
+  - MIT `.cursor/rules/security.mdc` guardrails, 8 hardened deployment/RLS templates, and a zero-dependency local bundle secret scanner
+  - Free passive live scanner (`https://vibe-checker.appwrite.network`) and zero-install `curl --fail-below` CI verification gate
+  - Read-only MCP server (`zColdWater/mcp-launch-audit`) exposing security, email DNS, and AI search checks to Claude Code and Cursor
 
 ### Privacy-First Alternatives
 
