@@ -760,7 +760,8 @@ AI assistants for database queries, schema design, and data analysis.
 - [Harness](https://www.harness.io/) - AI-powered CI/CD.
 - [Ona (formerly Gitpod)](https://ona.com/) - Cloud development environments and background agents.
 - [Bito Governor](https://bito.ai/) - Model router and cost optimizer for Claude Code, Cursor, and Codex.
-- [ccusage](https://github.com/ryoppippi/ccusage) - Token and cost reports for Claude Code and other coding agents. - [DidItReset](https://diditreset.com) - Free web tracker of verified global OpenAI Codex usage-limit resets, with a 24/48-hour forecast and a personal weekly-reset countdown.
+- [ccusage](https://github.com/ryoppippi/ccusage) - Token and cost reports for C
+- aude Code and other coding agents. - [DidItReset](https://diditreset.com) - Free web tracker of verified global OpenAI Codex usage-limit resets, with a 24/48-hour forecast and a personal weekly-reset countdown.
 
 ## Open Source Projects
 
