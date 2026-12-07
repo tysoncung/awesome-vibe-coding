@@ -1156,6 +1156,12 @@ Direct access to LLMs for building custom coding tools.
   - Pipeline generation
   - Security scanning
 
+- [Buddy.Works](https://buddy.works/agents) - Runs Claude Code, Codex, Cursor and other coding agents as pipeline actions or in cloud sandboxes.
+  - Agent runs triggered by opened pull requests, forwarded emails or new Sentry issues
+  - Linux sandboxes with the repository fetched in and Claude Code preinstalled
+  - Remote MCP server, skill and `bdy` CLI so a local agent can run pipelines and deploys
+  - 14-day trial, then paid plans from $29/mo plus usage
+
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI and report generator for AI coding-agent sessions.
   - Audits tokens, costs, tool calls, and run history
   - Supports local Claude Code, Codex CLI, Gemini CLI, Aider, Cursor, Qwen Code, Cline, OpenCode/OpenClaw, Kimi CLI, and JSON/JSONL traces
