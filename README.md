@@ -589,6 +589,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Context awareness
   - Search codebase
   - Extract from screenshots
+- [LogBrew](https://logbrew.co/) - Error tracking with logs and traces that coding agents read through a hosted MCP server and CLI.
+  - Errors grouped into issues with stack trace, logs, trace, and release
+  - Hosted MCP server at `https://logbrew.co/mcp` with OAuth, for Claude Code, Cursor, Codex, and other clients
+  - `logbrew` CLI with JSON output for agents
+  - Generous free tier with 100k errors and 50 GB of logs a month, no card needed
 
 ## AI Documentation & Comments
 
