@@ -493,6 +493,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Blocks `rm -rf` through an empty variable, `pkill` of other sessions, and `git add -A` of another session's edits
   - Each block tells the agent the safe command to use instead
   - MIT licensed, zero dependencies
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 giving coding agents spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with zero crypto-withdrawal endpoints.
 
 ## Browser Automation & UI Agents
 
