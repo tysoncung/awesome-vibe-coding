@@ -440,6 +440,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Teams and Slack integrations
   - Available on all paid Copilot plans
 
+- [ProPR](https://github.com/integry/propr) - Self-hosted platform that runs coding agents in isolated parallel jobs.
+  - Separate Docker containers and Git worktrees per task
+  - Turns labeled GitHub issues into reviewable pull requests
+  - Apache-2.0 self-hosted core; bring your own agent credentials
+
 - [Jules](https://jules.google/) - Google's cloud coding agent.
   - Takes a GitHub repo and a prompt, plans, and returns a PR
   - Plan and diff approval before commit
