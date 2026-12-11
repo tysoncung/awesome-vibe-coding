@@ -423,6 +423,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Hosting and one-click deploys included
   - Optional self-growing marketing site that publishes new SEO pages on a schedule
   - Free plan with daily credits; paid plans from $20/mo
+- [ThreeNative Studio](https://threenative.com/studio/) - AI game builder for 3D Three.js games.
+  - Chat with an AI agent to build the game, with a live playable preview
+  - Export the TypeScript source
+  - Built on the MIT ThreeNative engine
+  - Free trial, no card
 
 - [Devin](https://devin.ai/) - Cognition's autonomous AI software engineer.
   - Completes entire tasks with its own terminal and browser
