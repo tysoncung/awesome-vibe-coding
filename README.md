@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **288+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **296+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution!
 
@@ -510,7 +510,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - MIT licensed, zero dependencies
 
 - [TheGitAI](https://thegit.ai/) - Multi-model AI coding agent (CLI and desktop app) for Linux, macOS, and Windows.
-  - Switch between leading frontier models mid-session without losing context
+  - Switch between models mid-session without losing context
   - Native vision-based computer control on Linux, macOS, and Windows, including an isolated background screen on Linux and macOS
   - Chrome extension to control your existing signed-in browser directly from TheGitAI
   - Undo checkpoints, local memory, `AGENTS.md`, MCP, skills, voice dictation, and headless `ai -p` scripting
@@ -614,8 +614,8 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 - [LogBrew](https://logbrew.co/) - Error tracking with logs and traces that coding agents read through a hosted MCP server and CLI.
   - Errors grouped into issues with stack trace, logs, trace, and release
   - Hosted MCP server at `https://logbrew.co/mcp` with OAuth, for Claude Code, Cursor, Codex, and other clients
-  - `logbrew` CLI with JSON output for agents
-  - Generous free tier with 100k errors and 50 GB of logs a month, no card needed
+  - Command-line tool `logbrew` with JSON output for agents
+  - Free tier with 100k errors and 50 GB of logs a month, no card needed
 
 ## AI Documentation & Comments
 
