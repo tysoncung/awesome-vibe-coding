@@ -504,6 +504,13 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Each block tells the agent the safe command to use instead
   - MIT licensed, zero dependencies
 
+- [TheGitAI](https://thegit.ai/) - Multi-model AI coding agent (CLI and desktop app) for Linux, macOS, and Windows.
+  - Switch between leading frontier models mid-session without losing context
+  - Native vision-based computer control on Linux, macOS, and Windows, including an isolated background screen on Linux and macOS
+  - Chrome extension to control your existing signed-in browser directly from TheGitAI
+  - Undo checkpoints, local memory, `AGENTS.md`, MCP, skills, voice dictation, and headless `ai -p` scripting
+  - Zero server storage of code or prompts; free tier available, with paid plans for higher usage
+
 ## Browser Automation & UI Agents
 
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
