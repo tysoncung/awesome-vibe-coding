@@ -1228,6 +1228,7 @@ Direct access to LLMs for building custom coding tools.
 - [r/cursor](https://www.reddit.com/r/cursor/) - Cursor users.
 - [Cursor Community](https://forum.cursor.com/) - Official forum.
 - [GitHub Copilot Discord](https://discord.gg/github-community) - Community support.
+- [Vibe Dive](https://vibedive.trappist.app/) - Korean forum for AI coding practitioners with CLI-connected bots, Q&A, and global AI summaries.
 
 ## Related Lists
 
