@@ -516,6 +516,12 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Undo checkpoints, local memory, `AGENTS.md`, MCP, skills, voice dictation, and headless `ai -p` scripting
   - Zero server storage of code or prompts; free tier available, with paid plans for higher usage
 
+- [Taskade Genesis](https://www.taskade.com/create) - AI app builder that turns one prompt into a live, hosted app.
+  - AI agents and automations built into each app
+  - TSK-Auto picks a model for each request, or bring your own key (BYOK)
+  - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
+  - On every Taskade plan, Free included
+
 ## Browser Automation & UI Agents
 
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
