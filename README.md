@@ -520,7 +520,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - AI agents and automations built into each app
   - TSK-Auto picks a model for each request, or bring your own key (BYOK)
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
-  - Free plan available, paid plans from $10/month billed annually
+  - On every Taskade plan, Free included
 
 ## Browser Automation & UI Agents
 
