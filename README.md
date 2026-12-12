@@ -845,6 +845,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [GPT4All](https://gpt4all.io/) - Local LLM runner.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Reference tool for testing and debugging MCP servers.
 - [MuseCodeIcon](https://github.com/yourbossdonpely/musecodeicon) - Free, MIT-licensed desktop GUI (Windows, macOS, Linux) for Meta's Muse Code CLI: coding threads, approvals, diffs and plan meters. Unofficial, not affiliated with Meta.
+- [AndCode](https://github.com/yuga-hashimoto/and-code) - Open-source native Android client for running AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) on-device or remotely over SSH/HTTP with an embedded terminal, Git diff viewer, voice input, and MCP support. Available on GitHub Releases and F-Droid.
 
 ## Benchmarks & Evaluation
 
