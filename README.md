@@ -775,6 +775,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [Linear](https://linear.app/) - Issue tracking with AI features.
 - [Notion AI](https://www.notion.so/product/ai) - Docs with AI.
 - [Taskhold](https://taskhold.com/) - Hosted task list shared with Claude Code, Cursor and Codex over MCP; agents plan steps, report live progress and ask when stuck. Paid, 7-day trial.
+- [Shabash](https://shaba.sh/) - Mac app (macOS 13 or later) that lists every Claude Code, Codex and Cursor chat you already run, waiting ones first, gives each task a checklist and warns when a teammate's agent changes the same files; it doesn't start agents. Free.
 
 ### Git & Version Control
 
