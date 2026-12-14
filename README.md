@@ -494,6 +494,10 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - A separate review session checks the diff against the acceptance criteria
   - Merges only the reviewed head and cuts a tagged release
 
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop workspace for coordinating coding agents and reviewing repository changes.
+  - ProductDeveloper reads repository rules, proposes a change, edits the code, and runs relevant checks.
+  - Desktop installers for macOS and Windows; open-source core under MIT.
+
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers.
   - Desktop app for macOS and Linux, with an iPhone companion
   - Workflows mix agent, command and approval steps
