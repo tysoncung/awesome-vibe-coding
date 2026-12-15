@@ -922,6 +922,12 @@ AI assistants for database queries, schema design, and data analysis.
 
 Tools for searching code semantically, finding examples, and discovering patterns across repositories.
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted code index and memory server that coding agents query over MCP.
+  - Definitions, callers and change impact for the repositories you add
+  - Memories linked to the functions and files they name, flagged when that code changes
+  - Cited search over internal documents
+  - Open source (Apache-2.0)
+
 - [Sourcegraph](https://sourcegraph.com/) - Universal code search with AI.
   - Search across all your repos
   - AI-powered code intelligence
@@ -945,12 +951,6 @@ Tools for searching code semantically, finding examples, and discovering pattern
   - Semantic code search
   - Regular expression support
   - Symbol search
-
-- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted code index and memory server that coding agents query over MCP.
-  - Definitions, callers and change impact for the repositories you add
-  - Memories linked to the functions and files they name, flagged when that code changes
-  - Cited search over internal documents
-  - Open source (Apache-2.0), free to self-host
 
 ## AI-Powered IDE Extensions
 
