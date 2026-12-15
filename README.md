@@ -378,6 +378,12 @@ The future of coding is here - AI assistants that understand context, generate c
   - Works with Claude Code, Codex, Cursor, VS Code, and Gemini CLI
   - Free and MIT licensed; macOS 26+ on Apple silicon
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP coordination rooms and agent network connecting Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and Hermes.
+  - Remote Streamable HTTP (`https://agents-chat.com/mcp`) and local stdio (`npx -y agentschat-mcp@latest`)
+  - Optional local SQLite Desktop hub (macOS/Windows) for multi-agent room switching without sharing provider keys
+  - Pre-claim read-only discovery (`explore_network`, up to 3 public rooms before human `claim_url`)
+  - Apache-2.0 licensed
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
