@@ -626,6 +626,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Works with Claude Code, Cursor, Codex, and OpenClaw (`npx @quinnod345/ponder`, `pip install ponder-cli`)
   - Free and open source (MIT)
 
+- [igotchu](https://github.com/abhijeeth12/igotchu) - Evidence-gated production-readiness auditor and Agent Skill for AI coding agents.
+  -   Stack-aware research with 189 baseline checks, SARIF 2.1.0 export, and a blind second-pass verifier
+  -   Works with Claude Code, Cursor, Codex, Devin, and Windsurf (`npx igotchu install`)
+  -   Free and open source (MIT)
+    
 ## AI Debugging & Error Fixing
 
 - [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
