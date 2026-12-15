@@ -446,6 +446,8 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Also powers Devin Desktop (formerly Windsurf)
   - Pro from $20/mo
 
+- [Octuo](https://www.tutuo.ai/en/octuo/) - macOS and iOS app for coordinating multiple AI agents, including Claude Code and Codex.
+
 - [OpenHands (formerly OpenDevin)](https://github.com/OpenHands/OpenHands) - Open source AI coding agent.
   - Autonomous software development
   - Terminal and browser access
