@@ -1,10 +1,10 @@
-# Awesome Vibe Coding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Vibe Coding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Stars](https://img.shields.io/github/stars/tysoncung/awesome-vibe-coding?style=social)](https://github.com/tysoncung/awesome-vibe-coding)
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
 🔥 **296+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
-⭐ **Star this repo** to keep up with the AI coding revolution!
+⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
 The future of coding is here - AI assistants that understand context, generate code, debug issues, and pair program with you. This list covers the best tools, platforms, and resources for AI-assisted development.
 

@@ -2,6 +2,8 @@
 
 Thank you for your interest in contributing! This document provides guidelines for contributing to this awesome list of AI-powered coding tools.
 
+> ⭐ **Please star the repo!** If you find this list useful, a star is the easiest way to support it — and it helps other developers discover it. If you're about to submit a PR, a star is greatly appreciated. 🙏
+
 ## How to Contribute
 
 ### Adding a New Tool or Resource
