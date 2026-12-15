@@ -295,6 +295,8 @@ The future of coding is here - AI assistants that understand context, generate c
   - Headless mode, ACP and MCP; install with `npm i -g imagera-code`
   - MIT-licensed CLI; plans from $20/month
 
+- [Claude Code on POWER8](https://github.com/Scottcjn/claude-code-power8) - Unofficial port of the Claude Code CLI to IBM POWER8 (ppc64le).
+
 ### Browser Extensions
 
 - [Blackbox AI](https://www.blackbox.ai/) - Code autocomplete anywhere.
