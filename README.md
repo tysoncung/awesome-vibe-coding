@@ -384,6 +384,11 @@ The future of coding is here - AI assistants that understand context, generate c
   - Pre-claim read-only discovery (`explore_network`, up to 3 public rooms before human `claim_url`)
   - Apache-2.0 licensed
 
+- [Keenable](https://docs.keenable.ai/mcp-server) - Hosted MCP server that lets coding agents search the web and read pages as clean markdown.
+  - Hosted MCP: https://api.keenable.ai/mcp with an API key in `X-API-Key` (keyless option: https://api.keenable.ai/mcp-public, limited per IP)
+  - Stdio bridge for other clients: `npx -y @keenable/mcp` ([MIT repo](https://github.com/keenableai/keenable-mcp))
+  - Free key: 100,000 requests/month, then $4 per 1,000
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
