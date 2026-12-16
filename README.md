@@ -793,6 +793,7 @@ AI assistants for database queries, schema design, and data analysis.
 
 ## Productivity Tools
 
+- [Sightwell for Framer](https://addons.greatwork.company/framer-audit?ref=awesome-vibe-coding-tysoncung) - Sightwell is a Framer plugin that checks every page, component and CMS collection for SEO, accessibility and launch problems, and fixes what it can in place with a before and after preview.
 ### Code Organization
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
