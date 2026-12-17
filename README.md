@@ -327,6 +327,12 @@ The future of coding is here - AI assistants that understand context, generate c
   - Copy frames as HTML, React or Tailwind, or copy to Figma
   - Free plan; Pro from $16/editor/month
 
+- [Silt](https://silt.app/) - Design on your live React app.
+  - Claude Code, Codex or Cursor edit your running Next.js or Vite code on a canvas
+  - Parallel agents in separate git worktrees
+  - Each change opens as a GitHub pull request with before and after screenshots
+  - Free plan
+
 - [Butterfish](https://butterfi.sh/) - Shell copilot.
   - AI assistance in terminal
   - Context-aware suggestions
