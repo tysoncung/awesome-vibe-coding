@@ -1074,6 +1074,12 @@ Direct access to LLMs for building custom coding tools.
   - Failed requests are not billed
   - Pay as you go from a $5 prepaid balance, no free tier
 
+- [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: 500+ models from many providers, such as GLM, Kimi, Gemini and Claude, through one API key.
+  - Works with OpenAI-compatible coding tools by changing the base URL to `https://api.hopscotchlabs.ai/v1` and the key
+  - Model ids are pinned `provider/model`, for example `z-ai/glm-5.3`
+  - Chat models only, no embeddings endpoint
+  - Pay as you go from a $5 prepaid balance, no free tier
+
 ### Open Source Model Hosting
 
 - [Together AI](https://www.together.ai/) - Host open source models.
