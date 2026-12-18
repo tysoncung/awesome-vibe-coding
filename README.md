@@ -626,6 +626,13 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Works with Claude Code, Cursor, Codex, and OpenClaw (`npx @quinnod345/ponder`, `pip install ponder-cli`)
   - Free and open source (MIT)
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI.
+  - Secrets and forbidden-pattern scanning
+  - Risky shell-command guard
+  - Lint/typecheck/test and quick a11y gates
+  - MCP server for agent integration
+  - Free and open source (ISC)
+
 ## AI Debugging & Error Fixing
 
 - [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
