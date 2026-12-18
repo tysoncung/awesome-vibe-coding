@@ -393,6 +393,12 @@ The future of coding is here - AI assistants that understand context, generate c
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
 
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) - Open-source full-stack AI app builder and SaaS starter for Cloudflare Workers, driven by a coding agent via `start.md`.
+  - TanStack Start frontend with Cloudflare Workers, D1, R2, and the official `cf` CLI
+  - Built-in auth, billing adapters (Stripe, Dodo Payments, Waffo), 8-language i18n, MIT themes, and admin console
+  - Works with Codex, Claude Code, Orca, and Antigravity ([builder.a7s.ai](https://builder.a7s.ai/))
+  - MIT licensed; Cloudflare, model provider, and payment fees are billed separately
+
 - [Bolt.new](https://bolt.new/) - StackBlitz's AI app builder.
   - Build full-stack apps from prompts
   - Instant preview and deployment
