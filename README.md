@@ -539,6 +539,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
   - On every Taskade plan, Free included
 
+- [Krut AI](https://krut.ai/) - AI app builder for full-stack Next.js apps.
+  - Google sign-in and PostgreSQL built in
+  - Publishes over HTTPS on a krut.ai address or your own domain
+  - Free plan with one published app; paid plans from $19/month
+
 ## Browser Automation & UI Agents
 
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
