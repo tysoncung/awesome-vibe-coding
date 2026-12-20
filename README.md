@@ -793,6 +793,7 @@ AI assistants for database queries, schema design, and data analysis.
 
 ## Productivity Tools
 
+- [Rowferry for Google Sheets](https://addons.greatwork.company/sheets-sql?ref=awesome-vibe-coding-tysoncung) - Run SQL on MySQL, PostgreSQL, SQL Server or Oracle, keep results fresh in Google Sheets. Cell values become bound parameters, refresh runs hourly to weekly, your password stays in your Google account.
 ### Code Organization
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
