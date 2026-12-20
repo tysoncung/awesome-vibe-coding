@@ -538,6 +538,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - TSK-Auto picks a model for each request, or bring your own key (BYOK)
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
   - On every Taskade plan, Free included
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Browser Automation & UI Agents
 
