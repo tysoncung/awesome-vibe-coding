@@ -327,6 +327,12 @@ The future of coding is here - AI assistants that understand context, generate c
   - Copy frames as HTML, React or Tailwind, or copy to Figma
   - Free plan; Pro from $16/editor/month
 
+- [WeFork](https://wefork.ai/) - Conversational AI game studio and remixable browser game community.
+  - Generate playable 2D/3D HTML5 Canvas & WebGL mini-games via natural-language dialogue
+  - Instant zero-install play on desktop and mobile portrait
+  - 1-click Fork/Remix any community game with preserved creator lineage and revision rollback
+  - Free to play and create
+
 - [Butterfish](https://butterfi.sh/) - Shell copilot.
   - AI assistance in terminal
   - Context-aware suggestions
