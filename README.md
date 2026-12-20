@@ -793,6 +793,7 @@ AI assistants for database queries, schema design, and data analysis.
 
 ## Productivity Tools
 
+- [Sourceferry for Framer](https://addons.greatwork.company/framer-export?ref=awesome-vibe-coding-tysoncung) - Sourceferry is a Framer plugin that exports pages as a static HTML and CSS site or a Next.js project, with breakpoints, design styles, images and CMS content, plus a Sync tab for GitHub.
 ### Code Organization
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
