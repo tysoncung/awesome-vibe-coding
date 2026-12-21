@@ -1198,6 +1198,12 @@ Direct access to LLMs for building custom coding tools.
   - Free passive live scanner (`https://vibe-checker.appwrite.network`) and zero-install `curl --fail-below` CI verification gate
   - Read-only MCP server (`zColdWater/mcp-launch-audit`) exposing security, email DNS, and AI search checks to Claude Code and Cursor
 
+- [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - Alerts for coding agents when a service or package the project uses has a breach or a flaw.
+  - Covers online services (payment, database, hosting) as well as packages
+  - The agent checks each alert against the code and fixes it when you ask
+  - Plugin for Claude Code, OpenCode, Antigravity and Copilot CLI, MCP server, GitHub Action
+  - Free beta for 2 projects; plugin is MIT
+
 ### Privacy-First Alternatives
 
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant.
