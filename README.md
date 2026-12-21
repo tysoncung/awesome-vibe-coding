@@ -516,6 +516,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Workflows mix agent, command and approval steps
   - MIT licensed
 
+- [pi-n](https://github.com/zhexusun10/pi-n) - Local coding workbench powered by Pi.
+  - Trims duplicate tool descriptions to reduce harness tax, sets Bash timeouts and resumes interrupted turns
+  - A Rust scheduler runs independent agents in parallel and hands off changes through Git workspaces
+  - Supports ChatGPT sign-in and JavaScript Code Mode. Available under MIT for macOS, Windows and Linux
+
 - [call-me](https://github.com/radres/call-me) - Lets a coding agent ring or text your phone when it needs a decision.
   - Claude Code plugin and agent skill, plus a hosted MCP endpoint for any MCP client
   - Your spoken answer comes back to the agent as text
