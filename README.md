@@ -670,6 +670,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Smart locators
   - Fast execution
 
+- [Agnost AI](https://agnost.ai/) - Evals for the AI agents you ship, built from their production conversations
+  - Judges conversations and OpenTelemetry traces against plain-English checks
+  - Turns failures into eval datasets and runs them as a CI check on pull requests
+  - Free plan with 100,000 events a month, Pro $499/month
+
 ## AI Refactoring
 
 - [Sourcery](https://sourcery.ai/) - AI code reviewer for Python.
