@@ -587,6 +587,10 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Performance suggestions
   - Learning from team feedback
 
+- [Byheart](https://github.com/pzzaworks/byheart) - Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
+  - Runs as a report or as an agent hook
+  - Free and open source (MIT)
+
 - [Qodo (formerly CodiumAI)](https://www.qodo.ai/) - Code integrity platform.
   - Test generation
   - Code analysis
