@@ -626,6 +626,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Works with Claude Code, Cursor, Codex, and OpenClaw (`npx @quinnod345/ponder`, `pip install ponder-cli`)
   - Free and open source (MIT)
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Static analyzer for AI agent and MCP server code that flags reliability and security misconfigurations and applies suggested fixes as targeted edits.
+  - Deterministic rules across 9 agent SDKs (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain, CrewAI and more) and 7 languages
+  - Scanning runs locally with no LLM or code upload; applying fixes uses your own Anthropic, OpenAI or Google key
+  - Human, JSON or SARIF output; also runs as a local MCP server (`trustabl mcp`)
+  - Free and open source (Apache-2.0)
+
 ## AI Debugging & Error Fixing
 
 - [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
