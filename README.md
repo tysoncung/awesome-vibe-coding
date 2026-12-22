@@ -539,6 +539,12 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
   - On every Taskade plan, Free included
 
+- [Superagent](https://github.com/pungme/superagent-desktop) - Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel.
+  - One Conductor chat splits a job across agents, each on its own git worktree and branch
+  - Built-in browser the agents drive to check their work; iOS Simulator pane on macOS only
+  - iPhone and iPad companion app over an end-to-end encrypted relay
+  - macOS (Apple Silicon), Windows in beta; free, MIT licensed, uses your existing agent logins
+
 ## Browser Automation & UI Agents
 
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
