@@ -862,6 +862,11 @@ AI assistants for database queries, schema design, and data analysis.
 - [Vercel AI SDK](https://github.com/vercel/ai) - TypeScript toolkit for building AI apps and agents.
 - [FastMCP](https://github.com/jlowin/fastmcp) - Pythonic framework for building MCP servers and clients.
 
+- [Mova UI](https://mova-ui.com/) - Open-source (MIT) library of 220+ interactive React motion components with an offline CLI and coding-agent skill (`SKILL.md`).
+  - Ships View Transitions, Liquid Glass controls, and restrained UI micro-interactions
+  - Installable directly by Claude Code, Codex, and Cursor via `npx skills add Undertone0809/mova-ui`
+  - Free & MIT open-source
+
 ### Tools
 
 - [LocalGPT](https://github.com/PromtEngineer/localGPT) - Private document Q&A.
