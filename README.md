@@ -871,6 +871,11 @@ AI assistants for database queries, schema design, and data analysis.
 - [MuseCodeIcon](https://github.com/yourbossdonpely/musecodeicon) - Free, MIT-licensed desktop GUI (Windows, macOS, Linux) for Meta's Muse Code CLI: coding threads, approvals, diffs and plan meters. Unofficial, not affiliated with Meta.
 - [AndCode](https://github.com/yuga-hashimoto/and-code) - Open-source native Android client for running AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) on-device or remotely over SSH/HTTP with an embedded terminal, Git diff viewer, voice input, and MCP support. Available on GitHub Releases and F-Droid.
 
+- [Cublet](https://cublet.cc/) - Open-source (MIT) macOS disk space analyzer and cleaner with a built-in local Rust MCP server for coding agents.
+  - Diagnoses System Data, Xcode, Docker, and AI tool caches on APFS volumes
+  - Exposes safe scan and rebuildable-cache cleanup tools over MCP for Claude Code, Cursor, and Codex
+  - Free & MIT open-source
+
 ## Benchmarks & Evaluation
 
 ### Benchmark Datasets
