@@ -440,6 +440,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Built on the MIT ThreeNative engine
   - Free trial, no card
 
+- [Seele AI](https://www.seeles.ai/) - AI game development agent for 2D and 3D browser games.
+  - Describe game rules in chat and test the controls in a playable preview
+  - Generate scene assets and publish a web build for playtesters
+  - Free starting credits, with paid plans for further iterations
+
 - [Devin](https://devin.ai/) - Cognition's autonomous AI software engineer.
   - Completes entire tasks with its own terminal and browser
   - Self-serve since April 2025
