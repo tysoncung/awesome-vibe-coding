@@ -1074,6 +1074,11 @@ Direct access to LLMs for building custom coding tools.
   - Failed requests are not billed
   - Pay as you go from a $5 prepaid balance, no free tier
 
+- [MixAI](https://imixai.xyz/) - Hosted model gateway for coding clients that support a custom API base URL
+  - Offers OpenAI Chat Completions and Anthropic Messages depending on the model
+  - Lists supported request formats and prices by routing group in the [model catalog](https://imixai.xyz/pricing)
+  - Paid API access
+
 ### Open Source Model Hosting
 
 - [Together AI](https://www.together.ai/) - Host open source models.
