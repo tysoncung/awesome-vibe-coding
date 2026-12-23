@@ -1275,6 +1275,7 @@ Direct access to LLMs for building custom coding tools.
 - [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - ChatGPT resources.
 - [awesome-llm](https://github.com/Hannibal046/Awesome-LLM) - Large Language Models.
 - [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - AI tools collection.
+- [codeai.sh](https://codeai.sh/) - Curated directory of AI coding tools, coding agents, and AI IDEs.
 
 ## Contributing
 
