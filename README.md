@@ -714,6 +714,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 - [Vibe-Coding Prompt Template](https://github.com/KhazP/vibe-coding-prompt-template) - Five-step prompt workflow: deep research, PRD, tech design, AGENTS.md, build.
 - [Code Generation Patterns](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_format_inputs_to_ChatGPT_models.ipynb) - OpenAI cookbook.
 - [Sharpen](https://github.com/melthond/sharpen) - Claude Code plugin that, when turned on, rewrites each eligible prompt from the conversation, codebase and installed tools, and shows it for approval.
+- [RulesFile](https://rulesfile.com/) - Browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack. Free, no sign-up.
 
 ## Infrastructure & DevOps AI
 
