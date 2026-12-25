@@ -758,6 +758,10 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
   - Policy controls, approvals and an audit log
   - Free plan; Pro $25/mo billed monthly
+- [MoltsHost](https://moltshost.com) - Hosting that an AI coding tool deploys to over MCP.
+  - Works from Claude Code, Codex and Cursor
+  - Logs, secrets, database and rollback from the chat
+  - Paid, from $2.95 a month
 
 ## Database & SQL AI Tools
 
