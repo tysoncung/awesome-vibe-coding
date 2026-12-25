@@ -790,6 +790,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [Brilliant](https://brilliant.org/) - CS fundamentals with AI.
 - [Wikivibe](https://wikivibe.ru/en/) - Practical knowledge base for AI-assisted development with guides, a glossary, jobs, and a public MCP endpoint.
 - [Vibe Coding with Confidence](https://zalt.me/guides/vibe-coding) - Web handbook on building AI-assisted apps that work beyond the demo: plan, build, debug, harden, ship, operate, and scale.
+- [Claude_100](https://github.com/lsszz2100/Claude_100) - Open-source Claude Code handbook with 100 chapters, from first setup to advanced agent workflows; Korean edition with an English README, MIT license.
 
 ## Productivity Tools
 
