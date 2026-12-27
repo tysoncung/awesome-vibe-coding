@@ -1074,6 +1074,12 @@ Direct access to LLMs for building custom coding tools.
   - Failed requests are not billed
   - Pay as you go from a $5 prepaid balance, no free tier
 
+- [Heli](https://getheli.ru) - OpenAI-compatible API for more than 1,500 models, with payment in rubles.
+  - One key and the base URL `https://getheli.ru/v1`
+  - 13 models whose IDs end in `:free`
+  - B2B invoices for companies in Russia
+  - Public documentation and code examples
+
 ### Open Source Model Hosting
 
 - [Together AI](https://www.together.ai/) - Host open source models.
