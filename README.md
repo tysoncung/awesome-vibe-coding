@@ -1074,10 +1074,10 @@ Direct access to LLMs for building custom coding tools.
   - Failed requests are not billed
   - Pay as you go from a $5 prepaid balance, no free tier
 
-### Open Source Model Hosting
-
 - [Vooqi API](https://vooqi.xyz/) - OpenAI-compatible multi-model API gateway.
   - Usage-based billing
+
+### Open Source Model Hosting
 
 - [Together AI](https://www.together.ai/) - Host open source models.
   - DeepSeek, Qwen, Kimi, GLM, gpt-oss
