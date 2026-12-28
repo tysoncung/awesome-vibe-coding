@@ -1076,6 +1076,9 @@ Direct access to LLMs for building custom coding tools.
 
 ### Open Source Model Hosting
 
+- [Vooqi API](https://vooqi.xyz/) - OpenAI-compatible multi-model API gateway.
+  - Usage-based billing
+
 - [Together AI](https://www.together.ai/) - Host open source models.
   - DeepSeek, Qwen, Kimi, GLM, gpt-oss
   - Fast inference
