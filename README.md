@@ -35,6 +35,7 @@ The future of coding is here - AI assistants that understand context, generate c
 - [AI Code Search & Discovery](#ai-code-search--discovery)
 - [AI-Powered IDE Extensions](#ai-powered-ide-extensions)
 - [Learning Paths & Tutorials](#learning-paths--tutorials)
+- [Demos & Examples](#demos--examples)
 - [Success Stories & Case Studies](#success-stories--case-studies)
 - [Model Providers & APIs](#model-providers--apis)
 - [Enterprise & Team Tools](#enterprise--team-tools)
@@ -1105,6 +1106,18 @@ Structured guides for mastering AI-assisted development.
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - Transformers, fine-tuning, and evaluation.
 - [Building Custom AI Tools](https://platform.openai.com/docs/guides/function-calling) - OpenAI functions.
 - [Evaluating Code LLMs](https://github.com/bigcode-project/bigcode-evaluation-harness) - Benchmark creation.
+
+## Demos & Examples
+
+Official cookbooks, reference implementations, and example projects that show AI coding tools in action — the quickest way to see what a tool can actually do before wiring it into a real workflow.
+
+- [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) - Official examples for building with Claude and Claude Code (agents, MCP, tool use, evals).
+- [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Worked examples and recipes.
+- [Claude Agent SDK — Python](https://github.com/anthropics/claude-agent-sdk-python) / [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript) - Reference SDKs with examples for building your own coding agents.
+- [Anthropic Quickstarts](https://github.com/anthropics/anthropic-quickstarts) - Claude starter templates and quickstart projects.
+- [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Official OpenAI examples and recipes.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Reference agent framework with worked examples.
+- [Google Gemini Cookbook](https://github.com/google-gemini/cookbook) - Gemini examples, guides, and starter notebooks.
 
 ## Success Stories & Case Studies
 
