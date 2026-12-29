@@ -549,15 +549,22 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Steer local agents from web or mobile
   - Code and credentials stay local with zero token markup
   - Apache-2.0 open source ([GitHub](https://github.com/alookai/alook))
+
 - [Superagent](https://github.com/pungme/superagent-desktop) - Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel.
   - One Conductor chat splits a job across agents, each on its own git worktree and branch
   - Built-in browser the agents drive to check their work; iOS Simulator pane on macOS only
   - iPhone and iPad companion app over an end-to-end encrypted relay
   - macOS (Apple Silicon), Windows in beta; free, MIT licensed, uses your existing agent logins
+
 - [Krut AI](https://krut.ai/) - AI app builder for full-stack Next.js apps.
   - Google sign-in and PostgreSQL built in
   - Publishes over HTTPS on a krut.ai address or your own domain
   - Free plan with one published app; paid plans from $19/month
+
+- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code and Codex on your own Mac and Windows computers.
+  - One agent connects all of your machines and keeps long tasks running in the background
+  - Send tasks and check results from the web, WeChat or Telegram
+  - Free plan; Pro is $14.90/month
 
 ## Browser Automation & UI Agents
 
@@ -646,6 +653,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Scanning runs locally with no LLM or code upload; applying fixes uses your own Anthropic, OpenAI or Google key
   - Human, JSON or SARIF output; also runs as a local MCP server (`trustabl mcp`)
   - Free and open source (Apache-2.0)
+
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI.
   - Secrets and forbidden-pattern scanning
   - Risky shell-command guard
@@ -1139,6 +1147,7 @@ Direct access to LLMs for building custom coding tools.
 
 - [Vooqi API](https://vooqi.xyz/) - OpenAI-compatible multi-model API gateway.
   - Usage-based billing
+
 - [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: 500+ models from many providers, such as GLM, Kimi, Gemini and Claude, through one API key.
   - Works with OpenAI-compatible coding tools by changing the base URL to `https://api.hopscotchlabs.ai/v1` and the key
   - Model ids are pinned `provider/model`, for example `z-ai/glm-5.3`
