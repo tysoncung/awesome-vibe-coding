@@ -295,6 +295,12 @@ The future of coding is here - AI assistants that understand context, generate c
   - Headless mode, ACP and MCP; install with `npm i -g imagera-code`
   - MIT-licensed CLI; plans from $20/month
 
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Deterministic Rust CLI that compresses prompts and context locally so Claude usage limits last longer.
+  - Estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks budget
+  - No network or API key; not AI-powered — token counts are estimates (~4 chars/token), not billing
+  - Zero dependencies; install from crates.io as `claude-limit-saver` (binary `clsaver`)
+  - Free and open source (MIT)
+
 ### Browser Extensions
 
 - [Blackbox AI](https://www.blackbox.ai/) - Code autocomplete anywhere.
