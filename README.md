@@ -642,6 +642,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Scanning runs locally with no LLM or code upload; applying fixes uses your own Anthropic, OpenAI or Google key
   - Human, JSON or SARIF output; also runs as a local MCP server (`trustabl mcp`)
   - Free and open source (Apache-2.0)
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI.
+  - Secrets and forbidden-pattern scanning
+  - Risky shell-command guard
+  - Lint/typecheck/test and quick a11y gates
+  - MCP server for agent integration
+  - Free and open source (ISC)
 
 ## AI Debugging & Error Fixing
 
