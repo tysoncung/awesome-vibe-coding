@@ -919,6 +919,11 @@ AI assistants for database queries, schema design, and data analysis.
   - `unsaid plan` asks only for the decisions, without having the code written
   - Free and open source (MIT)
 
+- [Cublet](https://cublet.cc/) - Open-source (MIT) macOS disk space analyzer and cleaner with a built-in local Rust MCP server for coding agents.
+  - Diagnoses System Data, Xcode, Docker, and AI tool caches on APFS volumes
+  - Exposes safe scan and rebuildable-cache cleanup tools over MCP for Claude Code, Cursor, and Codex
+  - Free & MIT open-source
+
 ## Benchmarks & Evaluation
 
 ### Benchmark Datasets
