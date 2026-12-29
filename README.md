@@ -554,6 +554,10 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Built-in browser the agents drive to check their work; iOS Simulator pane on macOS only
   - iPhone and iPad companion app over an end-to-end encrypted relay
   - macOS (Apple Silicon), Windows in beta; free, MIT licensed, uses your existing agent logins
+- [Krut AI](https://krut.ai/) - AI app builder for full-stack Next.js apps.
+  - Google sign-in and PostgreSQL built in
+  - Publishes over HTTPS on a krut.ai address or your own domain
+  - Free plan with one published app; paid plans from $19/month
 
 ## Browser Automation & UI Agents
 
