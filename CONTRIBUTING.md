@@ -16,6 +16,7 @@ Thank you for your interest in contributing! This document provides guidelines f
    - Actively maintained or widely used
    - Accessible (has free tier, trial, or reasonable pricing)
    - Documented (has proper documentation)
+   - Run by a named person, team, or company
    - Not already listed
 5. **Follow the format** described below
 6. **Submit a pull request**
@@ -25,7 +26,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 Please use the following format for new entries:
 
 ```markdown
-- [Tool Name](https://url-to-tool.com) - Brief description of what it does
+- [Tool Name](https://url-to-tool.com) - Brief description of what it does.
   - Key feature 1
   - Key feature 2
   - Pricing/availability info (if relevant)
@@ -36,25 +37,29 @@ Please use the following format for new entries:
 - Highlight unique features
 - Be objective, not promotional
 - Include relevant details (languages supported, platforms, etc.)
+- End the description line with a full stop, and use at most four bullets
+- Start each bullet with a word, not with code or a link
+- Add your entry at the bottom of its section, with an empty line between entries that have bullets
 
 ### Categories
 
 Place your resource in the most appropriate category:
 
-- **AI Coding Assistants** - Full IDE integrations, CLI tools, browser extensions
-- **AI Code Completion** - Autocomplete and inline suggestions
-- **AI Code Review & Analysis** - Automated review tools
-- **AI Debugging & Error Fixing** - Debug assistants
+- **AI Coding Assistants** - Editors, CLI tools, and specialized tools such as MCP servers and skills
+- **AI Agents & Autonomous Coding** - App builders and agents that finish whole tasks
+- **Browser Automation & UI Agents** - Agents that drive a browser
+- **AI Code Review & Analysis** - Review bots and code checks
+- **AI Debugging & Error Fixing** - Debug assistants and error tracking for agents
 - **AI Documentation & Comments** - Doc generation
 - **AI Testing** - Test generation and automation
-- **AI Refactoring** - Code improvement tools
-- **Voice-Powered Coding** - Voice-based coding tools
-- **Pair Programming with AI** - Chat-based coding
-- **Learning & Education** - Educational resources
-- **Productivity Tools** - Supporting tools
-- **Open Source Projects** - OSS models, frameworks, tools
-- **Benchmarks & Comparisons** - Performance metrics
-- **Best Practices & Guides** - How-to guides
+- **Infrastructure & DevOps AI** - Hosting, deployment, and sandboxes for agents
+- **Learning & Education** - Courses, handbooks, and tutorials
+- **Productivity Tools** - Task lists, memory, and usage tracking for coding agents
+- **Open Source Projects** - Open models, frameworks, and tools
+- **Benchmarks & Evaluation** - Benchmarks, leaderboards, and comparisons
+- **Best Practices & Guides** - How-to guides and open standards
+- **Model Providers & APIs** - Model APIs and hosting
+- **Security & Privacy** - Checks that keep AI-written code and agents safe
 
 If your tool doesn't fit existing categories, propose a new one in your PR.
 
@@ -74,6 +79,13 @@ Resources should meet these criteria:
 - Duplicate entries
 - Vaporware or unreleased tools
 - Tools with predatory pricing or practices
+- General products and personal blogs where AI coding is only one topic among many
+- Links with referral, affiliate, or tracking parameters
+- API resellers that sell well below the provider's own price, share subscription accounts, or don't say who runs them
+
+New API gateways need a named operator, public terms and prices, and documentation that can be read without signing in.
+
+Entries are removed when a tool shuts down, its repository is archived, or its link stops working.
 
 ## Types of Contributions
 
@@ -140,17 +152,15 @@ Adding [Tool Name] - I'm a developer on this project
 
 **Good examples:**
 ```markdown
-- [Cursor](https://cursor.sh/) - AI-first code editor built on VSCode
-  - Chat with entire codebase
-  - Multi-file editing with AI
-  - GPT-4 powered tab completion
-  - Local and cloud models
+- [Zed](https://zed.dev/) - High-performance collaborative code editor with AI.
+  - Written in Rust, open source
+  - Local models via Ollama or LM Studio, or bring your own API keys
+  - Free Personal plan; Pro $10/mo for hosted models
 
-- [CodeLlama](https://github.com/facebookresearch/codellama) - Meta's open-source code generation model
-  - 7B, 13B, 34B parameter versions
-  - Supports Python, C++, Java, and more
-  - Fine-tuned for code completion
-  - Apache 2.0 license
+- [OpenSpec](https://github.com/Fission-AI/OpenSpec) - Spec-driven development workflow for coding agents.
+  - Change proposals and specs kept alongside the code
+  - Slash commands for Claude Code, Codex, and others
+  - MIT licensed
 ```
 
 **Bad examples:**
