@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **296+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **270+ AI coding tools and resources** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -13,7 +13,6 @@ The future of coding is here - AI assistants that understand context, generate c
 - [AI Coding Assistants](#ai-coding-assistants)
   - [Full IDE Integrations](#full-ide-integrations)
   - [CLI Tools](#cli-tools)
-  - [Browser Extensions](#browser-extensions)
   - [Specialized Tools](#specialized-tools)
 - [AI Agents & Autonomous Coding](#ai-agents--autonomous-coding)
 - [Browser Automation & UI Agents](#browser-automation--ui-agents)
@@ -50,29 +49,29 @@ The future of coding is here - AI assistants that understand context, generate c
 
 **Premium/Commercial:**
 
-- [Cursor](https://cursor.com/) - AI-first code editor built on VSCode with agent, chat, and Tab completion.
-  - Agent mode with Cursor's own Composer models plus Claude, GPT, and Gemini
-  - Tab completion powered by Cursor's in-house models
-  - Background agents, Bugbot PR review, and a CLI
-  - Free Hobby plan; Pro $20/mo, with Pro+ and Ultra tiers
+- [Grok Build (formerly Cursor)](https://cursor.com/) - AI-first code editor built on VSCode with agent, chat, and Tab completion.
+  - Renamed from Cursor on November 30, 2026, after SpaceX acquired it
+  - Third-party models (Claude, GPT, Gemini) need the Premium plan or above and are billed separately
+  - Cloud agents, Bugbot PR review, and a terminal agent
+  - Free plan; Plus $8/mo, Premium $30/mo, Super $100/mo, Ultra $200/mo
 
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer from GitHub.
   - Inline completions, chat, and agent mode in VSCode, JetBrains, Neovim, and Xcode
   - Multiple models (Claude, GPT-5.x, Gemini) with context windows up to 1M tokens
   - Cloud coding agent that takes issues and opens pull requests
-  - Free plan (2,000 completions and 50 chat requests per month); Pro $10/mo
+  - Free plan (2,000 completions per month plus a chat credit allowance); Pro $10/mo
 
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool.
   - Terminal agent with VSCode and JetBrains extensions, a desktop app, and a web version
   - Subagents, hooks, skills, and MCP support
-  - Powered by Claude Fable 5.1, Opus 5, and Sonnet 5
+  - Powered by Claude Opus 5.6, Sonnet 5.6, Haiku 5.5, and Fable 5.2
   - Included with Claude Pro ($20/mo) and Max plans, or pay per API token
 
 - [Tabnine](https://www.tabnine.com/) - Enterprise AI coding platform, acquired by Tricentis in July 2026.
   - Team-trained and private models
   - On-prem and air-gapped deployment
   - IDE integrations for VSCode and JetBrains
-  - No free or individual plan; enterprise pricing from $39 per user per month
+  - No free or individual plan; enterprise pricing on request
 
 - [Kiro](https://kiro.dev/) - AWS's spec-driven agentic IDE and CLI, successor to Amazon Q Developer and CodeWhisperer.
   - Specs, hooks, and steering files for structured agent work
@@ -86,29 +85,22 @@ The future of coding is here - AI assistants that understand context, generate c
   - Works entirely in the browser
   - Integrated with Replit hosting and databases
 
-- [Sourcegraph Cody](https://sourcegraph.com/cody) - AI coding assistant with codebase awareness.
-  - Understands entire codebase
-  - Code search integration
-  - Multi-repo context
-  - Enterprise only since July 2025; individual users are directed to Amp
-
 - [Valo](https://getvalo.dev/) - Desktop workspace that runs Claude Code, Codex, Gemini, Cursor and GLM side by side.
   - Windows, macOS and Linux
   - Per-tool permissions and custom Guards
   - Closed source with a free plan and optional Pro
 
 - [Windsurf (now Devin Desktop)](https://devin.ai/desktop) - Agentic IDE from Cognition, formerly Codeium.
-  - Built on VSCode with the Cascade agent
-  - Windsurf Plugin (formerly Codeium) for other editors with unlimited free autocomplete
+  - Built on VSCode with the Devin Local agent, which replaced Cascade
+  - Unlimited Tab completions on every plan, including Free
   - Multi-file editing and deep codebase understanding
-  - Free plan with a limited agent quota; paid Pro plan
+  - Free plan with a limited agent quota; Pro $20/mo
 
-- [JetBrains AI Assistant](https://www.jetbrains.com/ai/) - Built-in AI for IntelliJ IDEA family.
-  - Code completion and generation
-  - Chat with codebase
-  - Junie coding agent for autonomous tasks
-  - Works across all JetBrains IDEs
-  - Free tier included with JetBrains IDEs; AI Pro from $10/mo
+- [JetBrains Air](https://www.jetbrains.com/help/air/air-in-ides-overview.html) - Agent workspace built into JetBrains IDEs, replacing AI Assistant.
+  - Starts agents such as Junie, Codex, and Claude Agent, and reviews their changes in the IDE
+  - Bundled with 2026.3 IDEs; a Marketplace plugin for 2026.2
+  - AI Assistant gets no fixes or support after January 8, 2027
+  - No separate license; use a JetBrains AI plan or your own API keys
 
 - [Zed](https://zed.dev/) - High-performance collaborative code editor with AI.
   - Written in Rust, open source
@@ -128,7 +120,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Plan and Act modes for autonomous workflows
   - Create and edit files, run terminal commands
   - Local models via Ollama or LM Studio, or bring your own keys
-  - Apache 2.0, free
+  - Apache 2.0, free; Cline is joining Replit, and Cline accounts and credits end on January 15, 2027
 
 - [Kilo Code](https://github.com/Kilo-Org/kilocode) - Open-source coding agent for VSCode, JetBrains, and the CLI.
   - Code, Plan, Ask, Debug, and Review modes
@@ -136,18 +128,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - MCP marketplace and autonomous CI mode
   - MIT licensed
 
-- [Continue](https://continue.dev/) - Open-source AI code assistant, acquired by Cursor in June 2026.
-  - VSCode and JetBrains
-  - Bring your own LLM
-  - Apache 2.0 code still available, but the repository is read-only and unmaintained
-
 - [NotFair Plugin (formerly Toprank)](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI coding agents.
-
-- [Tabby](https://tabbyml.github.io/tabby/) - Self-hosted AI coding assistant.
-  - Open source
-  - Self-hosted
-  - No telemetry
-  - GPU/CPU support
 
 - [Volt](https://github.com/LeulAria/volt) - Open-source agentic code editor on the VS Code core, highly inspired by Cursor.
   - Drives Claude Code, Codex, and Grok (early access) over ACP, plus local models via Ollama
@@ -167,7 +148,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - 1M-token context with built-in Google Search grounding
   - File, shell, and web tools plus MCP support
   - GitHub Actions integration for PR review and issue triage
-  - Apache 2.0; free tier with Google sign-in
+  - Apache 2.0; needs a paid API key since individual Google sign-in moved to Antigravity CLI in June 2026
 
 - [OpenCode](https://github.com/anomalyco/opencode) - Open-source, provider-agnostic terminal coding agent.
   - Build and plan agents with a permissioned read-only plan mode
@@ -187,7 +168,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Multiple models including Claude and GPT-5
   - Requires a paid Copilot subscription
 
-- [Pi](https://github.com/badlogic/pi-mono) - Minimal, self-extending TypeScript coding agent and toolkit.
+- [Pi](https://github.com/earendil-works/pi) - Minimal, self-extending TypeScript coding agent and toolkit.
   - Four core tools and a very small system prompt
   - The agent writes its own extensions
   - Reusable packages for LLM access, agent core, and TUI
@@ -204,17 +185,17 @@ The future of coding is here - AI assistants that understand context, generate c
   - VSCode, Zed, and JetBrains plugins plus a desktop app
   - Apache 2.0
 
-- [Grok Build](https://github.com/xai-org/grok-build) - xAI's open-source Rust terminal coding agent.
+- [Grok Build TUI](https://github.com/xai-org/grok-build) - Open-source Rust terminal agent of Grok Build (formerly Cursor).
   - Full-screen TUI, headless CI mode, and editor embedding
   - Up to eight subagents in isolated worktrees
-  - Apache 2.0; requires a SuperGrok or X Premium+ subscription
+  - Apache 2.0; shares its usage limits with the Grok Build editor plans
 
-- [Muse Code](https://developer.meta.com/ai/products/muse-code/) - Meta's terminal coding agent powered by Muse Spark models.
+- [Muse Code](https://dev.meta.ai/products/muse-code) - Meta's terminal coding agent powered by Muse Spark models.
   - Lead session spawns child agents in per-child Git worktrees
   - Voice mode, computer use, and a GitHub bot
   - Open-source CLI client with hosted inference; subscriptions from $5/mo
 
-- [Mistral Vibe](https://github.com/mistralai/mistral-vibe) - Mistral's open-source coding agent CLI built around Devstral 2.
+- [Mistral Vibe](https://github.com/mistralai/mistral-vibe) - Mistral's open-source coding agent CLI for Mistral models.
   - Works with Mistral API models
   - Apache 2.0
 
@@ -223,7 +204,7 @@ The future of coding is here - AI assistants that understand context, generate c
 
 - [Warp](https://www.warp.dev/) - AI-powered terminal with a built-in coding agent.
   - Natural language to commands and agent mode
-  - Source-available; free plan with limited credits
+  - Open source (AGPL); the free plan is pay-as-you-go for agent use
   - Build $20/mo, Max $200/mo
 
 - [Mel](https://www.openmel.dev) - Agentic terminal with a lead agent that runs worker agents in parallel.
@@ -290,6 +271,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Deterministic checks for spacing, type scale and contrast before handoff
   - Runs locally with zero telemetry
   - Free; source-available under PolyForm Shield 1.0.0; install with `npx @easestart/design-os init`
+
 - [Imagera Code](https://imagera.ai/code) - Terminal coding agent built on OpenCode, with many model providers on one subscription.
   - Reads and edits the project, runs commands and tests, and shows the diff
   - Claude, GPT, Gemini and hundreds of other models; no 3-hour lockouts, one weekly limit
@@ -302,17 +284,9 @@ The future of coding is here - AI assistants that understand context, generate c
   - Zero dependencies; install from crates.io as `claude-limit-saver` (binary `clsaver`)
   - Free and open source (MIT)
 
-### Browser Extensions
-
-- [Blackbox AI](https://www.blackbox.ai/) - Code autocomplete anywhere.
-  - Works in browser
-  - Chrome extension
-  - Multiple languages
-  - Code search
-
 ### Specialized Tools
 
-- [v0 by Vercel](https://v0.dev/) - Generate UI from text.
+- [v0 by Vercel](https://v0.app/) - Generate UI and full-stack apps from text.
   - React/Next.js components
   - Tailwind CSS
   - Interactive preview
@@ -320,10 +294,9 @@ The future of coding is here - AI assistants that understand context, generate c
 
 - [Screenshot to Code](https://screenshottocode.com/) - Convert designs to code.
   - Works with OpenAI, Claude, and Gemini vision models
-  - HTML/Tailwind output
-  - React/Vue/Svelte support
+  - HTML with Tailwind or CSS, React, Vue, Bootstrap, and Ionic output
 
-- [Google Stitch (formerly Galileo AI)](https://stitch.withgoogle.com/) - AI for UI design.
+- [Google Stitch (formerly Galileo AI)](https://stitch.google.com/) - AI for UI design.
   - Text and image to UI designs
   - Export to Figma or code
   - Free Google Labs product
@@ -401,6 +374,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Hosted MCP: https://api.keenable.ai/mcp with an API key in `X-API-Key` (keyless option: https://api.keenable.ai/mcp-public, limited per IP)
   - Stdio bridge for other clients: `npx -y @keenable/mcp` ([MIT repo](https://github.com/keenableai/keenable-mcp))
   - Free key: 100,000 requests/month, then $4 per 1,000
+
 - [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
 ## AI Agents & Autonomous Coding
@@ -471,7 +445,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Also powers Devin Desktop (formerly Windsurf)
   - Pro from $20/mo
 
-- [Octuo](https://www.tutuo.ai/en/octuo/) - macOS and iOS app for coordinating multiple AI agents, including Claude Code and Codex.
+- [Octuo](https://www.tutuo.ai/en/octuo/) - macOS, iOS, Android, and web app for coordinating multiple AI agents, including Claude Code and Codex.
 
 - [OpenHands (formerly OpenDevin)](https://github.com/OpenHands/OpenHands) - Open source AI coding agent.
   - Autonomous software development
@@ -483,10 +457,10 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Runs on your machine with your own API keys
   - Free and open source, with an optional Pro tier
 
-- [GitHub Copilot coding agent](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent) - Background agent that turns issues into pull requests.
+- [GitHub Copilot cloud agent](https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent) - Background agent that turns issues into pull requests, formerly Copilot coding agent.
   - Assign an issue to Copilot and get a PR built on GitHub Actions
   - Teams and Slack integrations
-  - Available on all paid Copilot plans
+  - Available on all Copilot plans, including Free
 
 - [ProPR](https://github.com/integry/propr) - Self-hosted platform that runs coding agents in isolated parallel jobs.
   - Separate Docker containers and Git worktrees per task
@@ -503,10 +477,10 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Shareable threads
   - Successor to Cody for individual developers
 
-- [Factory Droid](https://docs.factory.ai/) - Enterprise agent covering coding, review, QA, and docs.
+- [Factory Droid](https://docs.factory.com/) - Enterprise agent covering coding, review, QA, and docs.
   - Desktop, CLI, web, and headless modes
   - Connectors, skills, plugins, and hooks
-  - Enterprise pricing
+  - Free with your own keys; Pro $20/mo, with team and enterprise plans
 
 - [Goose](https://github.com/aaif-goose/goose) - Open-source AI agent framework, originally from Block.
   - Now governed by the Linux Foundation's Agentic AI Foundation
@@ -581,22 +555,15 @@ Tools that can autonomously build apps, implement features, or complete coding t
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
 
 - [Stagehand](https://www.stagehand.dev/) - AI browser automation framework.
-  - Driver-agnostic (CDP) with SDKs for TypeScript, Python, Go, Java, Ruby, and Rust
+  - TypeScript, Python, and Go SDKs in v4
   - Atomic primitives (act, extract, observe)
-  - Dynamic agent for high-level decisions
-  - Integrates OpenAI/Anthropic computer use models
-  - Production-ready
+  - Driver-agnostic (CDP)
 
 - [browser-use](https://github.com/browser-use/browser-use) - Open-source AI web automation.
   - Make websites accessible for AI agents
   - Automate online tasks
   - Python-based
   - Simple API
-
-- [ChatGPT agent](https://help.openai.com/en/articles/11752874-chatgpt-agent) - OpenAI's browser and computer-use agent (formerly Operator).
-  - Full browser control via AI
-  - Natural language automation
-  - Built into ChatGPT
 
 - [Skyvern](https://www.skyvern.com/) - Browser automation API.
   - Computer vision based
@@ -614,7 +581,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Agents call `take_screenshot` to see a page as PNG, JPEG, WebP or PDF
   - Full page, device presets, dark mode, single element
   - Plain HTTP API and OpenAPI spec too
-  - Free plan: 100 screenshots/month, no card
+  - Free plan: 50 screenshots/month, no card
 
 ## AI Code Review & Analysis
 
@@ -628,11 +595,9 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Runs as a report or as an agent hook
   - Free and open source (MIT)
 
-- [Qodo (formerly CodiumAI)](https://www.qodo.ai/) - Code integrity platform.
-  - Test generation
-  - Code analysis
-  - Bug detection
-  - VSCode/JetBrains plugins
+- [Qodo (formerly CodiumAI)](https://www.qodo.ai/) - AI code review and governance platform.
+  - Code analysis and bug detection in pull requests
+  - IDE plugins were retired on October 30, 2026
 
 - [Snyk Code](https://snyk.io/product/snyk-code/) - Security-focused code analysis.
   - Real-time scanning
@@ -640,7 +605,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - AI-powered
   - IDE integration
 
-- [DeepSource](https://deepsource.io/) - Automated code review.
+- [DeepSource](https://deepsource.com/) - Automated code review.
   - 10+ languages
   - Security & style
   - Fix automation
@@ -649,17 +614,17 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 - [SonarQube for IDE (formerly SonarLint)](https://www.sonarsource.com/products/sonarlint/) - IDE code quality.
   - Real-time feedback
   - Multiple IDEs
-  - Free and open source
+  - Free; the bundled analyzers are source-available
 
 - [Greptile](https://www.greptile.com/) - AI PR reviewer that indexes the whole codebase.
   - Learns standards from team comments
   - Plain-English custom rules
-  - Free tier; Pro $30 per seat per month
+  - No seat fee; pay as you go at $1 per credit, or Core at $100/mo; free for qualifying open-source projects
 
-- [Cursor Bugbot](https://cursor.com/bugbot) - Cursor's GitHub PR review bot focused on logic bugs.
+- [Bugbot](https://cursor.com/bugbot) - Grok Build's (formerly Cursor's) PR review bot focused on logic bugs.
+  - Works with GitHub, GitLab, Bitbucket, and Azure DevOps
   - Direct PR comments with fix suggestions
-  - Bugbot rules
-  - 14-day free trial, then paid
+  - Usage-based pricing, about $1.00-$1.50 a review
 
 - [Ponder](https://github.com/Quinnod345/ponder) - Zero-dependency CLI and agent skill that makes a coding agent review its own work in stages and blocks completion until the review settles.
   - Evaluates work units across 4 adversarial lenses (`skeptic`, `builder`, `dreamer`, `empath`) with an append-only ledger in `.ponder/sessions/`
@@ -676,11 +641,13 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 ## AI Debugging & Error Fixing
 
 - [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
+
 - [Pieces for Developers](https://pieces.app/) - AI coding workflow tool.
   - Save and share snippets
   - Context awareness
   - Search codebase
   - Extract from screenshots
+
 - [LogBrew](https://logbrew.co/) - Error tracking with logs and traces that coding agents read through a hosted MCP server and CLI.
   - Errors grouped into issues with stack trace, logs, trace, and release
   - Hosted MCP server at `https://logbrew.co/mcp` with OAuth, for Claude Code, Cursor, Codex, and other clients
@@ -700,7 +667,7 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Natural language docs
 
 - [DocuWriter.ai](https://www.docuwriter.ai/) - Code documentation automation.
-  - Supports 12+ languages
+  - Supports all major programming languages
   - API docs
   - Comments generation
 
@@ -717,14 +684,14 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Smart locators
   - Fast execution
 
-- [Agnost AI](https://agnost.ai/) - Evals for the AI agents you ship, built from their production conversations
+- [Agnost AI](https://agnost.ai/) - Evals for the AI agents you ship, built from their production conversations.
   - Judges conversations and OpenTelemetry traces against plain-English checks
   - Turns failures into eval datasets and runs them as a CI check on pull requests
   - Free plan with 100,000 events a month, Pro $499/month
 
 ## AI Refactoring
 
-- [Sourcery](https://sourcery.ai/) - AI code reviewer for Python.
+- [Sourcery](https://sourcery.ai/) - AI code reviewer for Python, TypeScript, Java, Go, Rust, and more.
   - Automated refactoring
   - Code quality metrics
   - IDE integration
@@ -757,14 +724,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
 
 - [ChatGPT](https://chatgpt.com/) - Chat, data analysis, and Codex cloud coding tasks.
 - [Claude](https://claude.ai/) - Long context coding assistant.
-- [Gemini Code Assist](https://cloud.google.com/gemini/docs/codeassist/overview) - Google's coding assistant for Business and Enterprise; the individual tier ended in June 2026 in favour of Antigravity.
 - [Perplexity](https://www.perplexity.ai/) - AI search with sources.
 
 ### Prompt Engineering for Code
 
 - [Prompt Engineering Guide for Code](https://www.promptingguide.ai/applications/coding) - Best practices.
 - [Vibe-Coding Prompt Template](https://github.com/KhazP/vibe-coding-prompt-template) - Five-step prompt workflow: deep research, PRD, tech design, AGENTS.md, build.
-- [Code Generation Patterns](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_format_inputs_to_ChatGPT_models.ipynb) - OpenAI cookbook.
 - [Sharpen](https://github.com/melthond/sharpen) - Claude Code plugin that, when turned on, rewrites each eligible prompt from the conversation, codebase and installed tools, and shows it for approval.
 - [RulesFile](https://rulesfile.com/) - Browser-based generator for AGENTS.md, CLAUDE.md, Cursor .mdc rules and Copilot instructions, with ready-made rules per tech stack. Free, no sign-up.
 
@@ -788,7 +753,7 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Waits for a verified Preview deployment state
   - Requires interactive confirmation before Production release
 
-- [Flisk](https://github.com/flisk-sh/flisk) - Local environment generator for AI-built apps.
+- [Flisk](https://github.com/flisk-sh/flisk-cli) - Local environment generator for AI-built apps.
   - One command from an empty folder to a running stack
   - Autodetects the app and generates the Docker Compose, Tilt and Traefik config around it
   - Free, open source (MIT)
@@ -806,7 +771,7 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
 - [DropTheHassle](https://dropthehassle.com) - Deploys a site or web app from an MCP client or CLI to a free HTTPS link or a .com domain, with no DNS setup.
   - First deploy works without an account and returns a claim link
   - Checks domain availability and attaches a domain already on the account; no tool can buy anything
-- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+- [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Boxes at once depend on the plan: 3 on Free, 30 on Pro, 60 on Max.
   - One microVM per agent run
   - Remote MCP server (Streamable HTTP, OAuth 2.1), CLI and REST API
   - Policy controls, approvals and an audit log
@@ -814,7 +779,7 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
 - [MoltsHost](https://moltshost.com) - Hosting that an AI coding tool deploys to over MCP.
   - Works from Claude Code, Codex and Cursor
   - Logs, secrets, database and rollback from the chat
-  - Paid, from $2.95 a month
+  - Paid; static hosting $9.95 a year, apps from $2.95 a month
 
 ## Database & SQL AI Tools
 
@@ -830,7 +795,7 @@ AI assistants for database queries, schema design, and data analysis.
   - Complex query generation
   - Explain existing queries
   - Schema-aware
-  - Free tier available
+  - Free trial, then paid plans
 
 - [Supabase Studio AI](https://supabase.com/) - PostgreSQL with AI features.
   - Schema generation
@@ -840,11 +805,9 @@ AI assistants for database queries, schema design, and data analysis.
 
 ## Learning & Education
 
-- [Exercism](https://exercism.org/) - Code practice with AI mentorship.
-- [Codewars](https://www.codewars.com/) - Coding challenges.
 - [LeetCode](https://leetcode.com/) - Interview prep (some AI features).
-- [CodeAcademy](https://www.codecademy.com/) - Interactive learning.
-- [Brilliant](https://brilliant.org/) - CS fundamentals with AI.
+- [Codecademy](https://www.codecademy.com/) - Interactive coding courses with an AI learning assistant.
+- [Brilliant](https://brilliant.org/) - Math and coding lessons with an AI tutor.
 - [Wikivibe](https://wikivibe.ru/en/) - Practical knowledge base for AI-assisted development with guides, a glossary, jobs, and a public MCP endpoint.
 - [Vibe Coding with Confidence](https://zalt.me/guides/vibe-coding) - Web handbook on building AI-assisted apps that work beyond the demo: plan, build, debug, harden, ship, operate, and scale.
 - [DSH Explore](https://dshapp.ai/templates) - Prompt templates paired with playable examples for learning how to specify interactive web apps.
@@ -856,27 +819,27 @@ AI assistants for database queries, schema design, and data analysis.
 ### Code Organization
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
-- [Notion AI](https://www.notion.so/product/ai) - Docs with AI.
+- [Notion AI](https://www.notion.com/product/ai) - Docs with AI.
 - [QuoteMem](https://github.com/QuoteMem/QuoteMem) - Retrieves past coding decisions with their source quotes.
   - Shares one local memory store across Claude Code, Codex and OpenCode
   - Keeps earlier versions when a decision changes
   - MIT license. Chat model API calls may incur charges.
 
 - [Taskhold](https://taskhold.com/) - Hosted task list shared with Claude Code, Cursor and Codex over MCP; agents plan steps, report live progress and ask when stuck. Paid, 7-day trial.
-- [Shabash](https://shaba.sh/) - Mac app (macOS 13 or later) that lists every Claude Code, Codex and Cursor chat you already run, waiting ones first, gives each task a checklist and warns when a teammate's agent changes the same files; it doesn't start agents. Free.
+- [Shabash](https://shabash.tech/) - Mac app (macOS 13 or later) that lists every Claude Code, Codex and Cursor chat you already run, waiting ones first, gives each task a checklist and warns when a teammate's agent changes the same files; it doesn't start agents. Free.
 
 ### Git & Version Control
 
 - [GitClear](https://www.gitclear.com/) - Code review metrics.
 - [What The Diff](https://whatthediff.ai/) - AI-powered PR descriptions.
-- [Gitsense](https://gitsense.com/) - Analytics and insights.
+- [Gitsense](https://gitsense.com/) - Packages repository knowledge into manifests that coding agents query from the command line.
 
 ### CI/CD & DevOps
 
 - [Harness](https://www.harness.io/) - AI-powered CI/CD.
 - [Ona (formerly Gitpod)](https://ona.com/) - Cloud development environments and background agents.
 - [Bito Governor](https://bito.ai/) - Model router and cost optimizer for Claude Code, Cursor, and Codex.
-- [ccusage](https://github.com/ryoppippi/ccusage) - Token and cost reports for Claude Code and other coding agents.
+- [ccusage](https://github.com/ccusage/ccusage) - Token and cost reports for Claude Code and other coding agents.
 - [DidItReset](https://diditreset.com) - Free web tracker of verified global OpenAI Codex usage-limit resets, with a 24/48-hour forecast and a personal weekly-reset countdown.
 
 ## Open Source Projects
@@ -890,25 +853,26 @@ AI assistants for database queries, schema design, and data analysis.
   - Apache 2.0
 
 - [DeepSeek V4](https://api-docs.deepseek.com/) - DeepSeek's current open-weight model family.
-  - V4-Pro and V4-Flash with 1M context
+  - V4.1-Flash with 1M context; it replaced V4-Flash, and V4-Pro is being phased out
   - Available via the DeepSeek API and as open weights
   - Successor to DeepSeek Coder V2, V3, and R1
 
-- [Devstral 2](https://mistral.ai/news/devstral-2-vibe-cli/) - Mistral's open-weight agentic coding models.
-  - Devstral 2 (123B) and Devstral Small 2 (24B)
-  - 256K context
-  - Pairs with the Mistral Vibe CLI
+- [Devstral 2](https://mistral.ai/news/devstral-2-vibe-cli/) - Mistral's open-weight agentic coding models from December 2025.
+  - Devstral 2 (123B) and Devstral Small 2 (24B), 256K context
+  - Retired from Mistral's API in 2026
 
 - [gpt-oss](https://openai.com/index/introducing-gpt-oss/) - OpenAI's open-weight models.
   - gpt-oss-120b and gpt-oss-20b
   - Apache 2.0
   - Runs locally via Ollama, LM Studio, and vLLM
 
-- [Kimi K2](https://github.com/MoonshotAI/Kimi-K2) - Moonshot AI's open-weight agentic model.
-  - Mixture-of-experts with strong tool use
-  - Powers Kimi Code CLI
+- [Kimi K3](https://huggingface.co/moonshotai/kimi-k3) - Moonshot AI's open-weight agentic coding model, successor to Kimi K2.
+  - Mixture-of-experts with 1M context
+  - Recommended with Kimi Code CLI
+  - Kimi K3 License
 
-- [GLM-5](https://github.com/zai-org/GLM-5) - Z.ai's open-weight coding and agent model.
+- [GLM-5](https://github.com/zai-org/GLM-5) - Z.ai's open-weight coding and agent model family.
+  - GLM-5.1, 5.2, and 5.3 followed the first GLM-5 release
   - Available through the GLM Coding Plan and as open weights
 
 - [Phi-4](https://huggingface.co/microsoft/phi-4) - Microsoft's small models.
@@ -925,8 +889,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [Guidance](https://github.com/guidance-ai/guidance) - Control LLM generation.
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous AI agent.
 - [Vercel AI SDK](https://github.com/vercel/ai) - TypeScript toolkit for building AI apps and agents.
-- [FastMCP](https://github.com/jlowin/fastmcp) - Pythonic framework for building MCP servers and clients.
-
+- [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients.
 - [Mova UI](https://mova-ui.com/) - Open-source (MIT) library of 220+ interactive React motion components with an offline CLI and coding-agent skill (`SKILL.md`).
   - Ships View Transitions, Liquid Glass controls, and restrained UI micro-interactions
   - Installable directly by Claude Code, Codex, and Cursor via `npx skills add Undertone0809/mova-ui`
@@ -944,7 +907,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [MuseCodeIcon](https://github.com/yourbossdonpely/musecodeicon) - Free, MIT-licensed desktop GUI (Windows, macOS, Linux) for Meta's Muse Code CLI: coding threads, approvals, diffs and plan meters. Unofficial, not affiliated with Meta.
 - [AndCode](https://github.com/yuga-hashimoto/and-code) - Open-source native Android client for running AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) on-device or remotely over SSH/HTTP with an embedded terminal, Git diff viewer, voice input, and MCP support. Available on GitHub Releases and F-Droid.
 - [Unsaid](https://github.com/pzzaworks/unsaid) - Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
-  - `unsaid plan` asks only for the decisions, without having the code written
+  - The `unsaid plan` command asks only for the decisions, without having the code written
   - Free and open source (MIT)
 
 - [Cublet](https://cublet.cc/) - Open-source (MIT) macOS disk space analyzer and cleaner with a built-in local Rust MCP server for coding agents.
@@ -964,14 +927,15 @@ AI assistants for database queries, schema design, and data analysis.
 - [SWE-bench Pro](https://labs.scale.com/leaderboard/swe_bench_pro_public) - Harder long-horizon successor with 1,865 tasks across 41 repositories.
 - [Terminal-Bench](https://www.tbench.ai/) - Benchmark of agentic tasks carried out in a terminal.
 - [Aider Polyglot](https://aider.chat/docs/leaderboards/) - 225 Exercism exercises across six languages.
-- [SWE-rebench](https://swe-rebench.com/) - Monthly refreshed, contamination-resistant issue benchmark.
-- [LiveCodeBench](https://livecodebench.github.io/) - Continuously updated benchmark to prevent data contamination.
+- [SWE-rebench](https://swe-rebench.com/) - Contamination-resistant issue benchmark; its December 2026 leaderboard is expected to be the last.
+- [LiveCodeBench](https://livecodebench.github.io/) - Contest-problem benchmark that dates each problem to limit data contamination.
 
 ### Leaderboards & Comparisons
 
 - [Arena Code Leaderboard](https://arena.ai/leaderboard/code/webdev/) - Community-voted rankings for web development and agentic coding (formerly Chatbot Arena / LMArena).
 - [Artificial Analysis](https://artificialanalysis.ai/) - Speed, price, and quality metrics, including a Coding Agent Index.
-- [VibeToolRank](https://vibetoolrank.com/) - Independent hands-on tests of AI coding tools on the same standard tasks, with scores, free-tier limits and the raw test write-ups.
+- [VibeToolRank](https://vibetoolrank.com/) - Independent hands-on tests of AI coding tools, with scores, free-tier limits and the raw test write-ups.
+- [WhichAICoder](https://whichaicoder.com/) - Free guide with a top, runner-up, and budget pick per use case, a public scoring rubric, and dated price checks. Contains affiliate links.
 
 **Key Metrics to Compare:**
 - Pass@1, Pass@10 (success rates)
@@ -987,42 +951,42 @@ AI assistants for database queries, schema design, and data analysis.
 
 | Tool                     | Price                | Context                    | Best For                   | Offline           |
 | ------------------------ | -------------------- | -------------------------- | -------------------------- | ----------------- |
-| Cursor                   | Free / $20/mo        | 200K (1M in Max mode)      | Full IDE experience        | ❌                 |
+| Grok Build (ex-Cursor)   | Free / $8-$200/mo    | 256K to 1M by model        | Full IDE experience        | ❌                 |
 | GitHub Copilot           | Free / $10/mo        | Up to 1M (model dependent) | Completion and agents      | ❌                 |
 | Claude Code              | $20/mo Pro or API    | 1M                         | Terminal agent             | ❌                 |
 | Codex CLI                | ChatGPT plan or API  | Model dependent            | Terminal agent             | ❌                 |
 | Cline                    | Free (BYOK)          | Varies                     | Autonomous tasks           | ✅ (local models)  |
 | Windsurf (Devin Desktop) | Free tier / Pro      | Varies by model            | Agentic IDE, beginners     | ❌                 |
 | OpenCode                 | Free (BYOK)          | Varies                     | Open-source terminal agent | ✅ (local models)  |
-| Tabby                    | Free                 | Custom                     | Self-hosted                | ✅                 |
 | Zed                      | Free / $10/mo Pro    | Varies                     | Fast editor, collaboration | ✅ (local models)  |
 
 ## Cost Comparison
 
 ### Free Tier Options
 
-- ✅ **GitHub Copilot Free** - 2,000 completions and 50 chat requests per month
+- ✅ **GitHub Copilot Free** - 2,000 completions per month plus a chat credit allowance
 - ✅ **Cline** - Free, open-source extension; bring your own keys or local models
 - ✅ **OpenCode** - Free, MIT-licensed terminal agent; bring your own keys or local models
-- ✅ **Gemini CLI** - Free tier with Google sign-in
-- ✅ **Windsurf Plugin (formerly Codeium)** - Unlimited autocomplete on the free tier; agent use is quota-limited
-- ✅ **Zed** - Free editor; unlimited AI with your own keys or local models, 2,000 free edit predictions
-- ✅ **Tabby** - Free self-hosted Community edition (up to 5 users)
+- ✅ **Google Antigravity** - Free plan with a weekly quota that covers the IDE and the CLI
+- ✅ **Devin Desktop (formerly Windsurf)** - Unlimited Tab completions on the free plan; agent use is quota-limited
+- ✅ **Zed** - Free editor; unlimited AI with your own keys, local models, or external agents
 - ✅ **Bolt.new** - Free plan with a monthly token allowance
-- ✅ **JetBrains AI** - Free tier included with JetBrains IDEs
-- ✅ **[WhichAICoder](https://whichaicoder.com/)** - Free guide that picks one AI coding tool per use case, with a public scoring rubric and dated, sourced price checks.
 
 ## Best Practices & Guides
 
 ### Effective AI-Assisted Coding
 
-- [AI-Enhanced Development Workflow](https://github.blog/2023-06-20-how-to-write-better-prompts-for-github-copilot/) - GitHub's guide.
-- [The Art of AI Coding](https://code.visualstudio.com/docs/editor/artificial-intelligence) - VSCode docs.
+- [Not All AI-Assisted Programming Is Vibe Coding](https://simonwillison.net/2025/Mar/19/vibe-coding/) - Simon Willison on what the term means and when the approach fits.
+- [How to Write Better Prompts for GitHub Copilot](https://blog.github.com/developer-skills/github/how-to-write-better-prompts-for-github-copilot/) - GitHub's guide.
+- [GitHub Copilot in VS Code](https://code.visualstudio.com/docs/editor/artificial-intelligence) - VSCode docs.
+- [AGENTS.md](https://agents.md/) - Open format for giving coding agents project instructions, stewarded by the Agentic AI Foundation.
+- [Agent Skills](https://agentskills.io/home) - Open standard for packaging know-how into `SKILL.md` folders that agents load on demand.
+- [MCP Registry](https://modelcontextprotocol.io/registry/about) - Official directory of public Model Context Protocol servers, in preview.
 
 ### Security & Privacy
 
-- [AI Code Security Best Practices](https://owasp.org/www-project-machine-learning-security-top-10/) - OWASP.
-- [Securing AI-Generated Code](https://github.blog/2023-05-09-github-copilot-for-business-is-now-available/) - GitHub.
+- [Secure Coding with AI Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html) - OWASP on hallucinated dependencies, prompt injection, MCP tools, and sandboxing.
+- [Security-Focused Guide for AI Code Assistant Instructions](https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions) - OpenSSF on writing instructions that lead assistants to safer code.
 
 ## AI Code Search & Discovery
 
@@ -1042,15 +1006,13 @@ Tools for searching code semantically, finding examples, and discovering pattern
 
 - [grep.app](https://grep.app/) - Search across GitHub repos.
   - Fast regex search
-  - 500K+ repos indexed
+  - 1M+ repos indexed
   - Real-time results
   - Free to use
 
-- [searchcode](https://searchcode.com/) - Source code search engine.
-  - 75+ billion lines of code
-  - Multiple languages
-  - API access
-  - Open source
+- [searchcode](https://searchcode.com/) - Code intelligence service for public repositories.
+  - Analyzes one repository at a time through a REST API or MCP
+  - Free beta
 
 - [GitHub Code Search](https://github.com/features/code-search) - Native GitHub search.
   - Powered by AI
@@ -1067,22 +1029,16 @@ Extensions and plugins that enhance your coding environment with AI capabilities
 - [GitHub Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat) - Chat interface for Copilot.
 - [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) - Autonomous coding agent.
 - [CodeGPT](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt) - Multiple AI providers.
-- [Windsurf Plugin (formerly Codeium)](https://docs.devin.ai/windsurf/plugins/getting-started) - Free AI autocomplete.
-- [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue) - Open-source AI assistant (unmaintained since June 2026).
-- [Tabnine](https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode) - AI code completion (legacy listing, enterprise only).
 
 ### JetBrains Plugins
 
 - [GitHub Copilot](https://plugins.jetbrains.com/plugin/17718-github-copilot) - Official Copilot plugin.
-- [AI Assistant](https://plugins.jetbrains.com/plugin/22282-ai-assistant) - Built-in JetBrains AI.
-- [Junie](https://www.jetbrains.com/junie/) - JetBrains' coding agent.
+- [Junie](https://junie.jetbrains.com/) - JetBrains' coding agent, now run from Air, the CLI, GitHub, and GitLab.
 - [Sweep](https://sweep.dev/) - AI autocomplete and coding agent for JetBrains.
-- [Tabnine](https://plugins.jetbrains.com/plugin/12798-tabnine-ai-code-completion) - AI completion (legacy listing, enterprise only).
 
 ### Neovim Plugins
 
 - [copilot.vim](https://github.com/github/copilot.vim) - GitHub Copilot for Vim/Neovim.
-- [windsurf.nvim](https://github.com/Exafunction/windsurf.nvim) - Free AI completion (formerly codeium.nvim).
 - [copilot.lua](https://github.com/zbirenbaum/copilot.lua) - Lua Copilot client for Neovim.
 
 ## Learning Paths & Tutorials
@@ -1093,28 +1049,27 @@ Structured guides for mastering AI-assisted development.
 
 - [Getting Started with GitHub Copilot](https://github.com/skills/getting-started-with-github-copilot) - Official GitHub Skills course.
 - [Intro to AI Agents](https://www.codecademy.com/learn/intro-to-ai-agents) - Codecademy interactive course.
-- [AI Python for Beginners](https://www.deeplearning.ai/short-courses/ai-python-for-beginners/) - DeepLearning.AI course that teaches Python with an AI assistant.
+- [AI Python for Beginners](https://www.deeplearning.ai/courses/ai-python-for-beginners) - DeepLearning.AI course that teaches Python with an AI assistant.
 
 ### Intermediate
 
-- [Advanced Prompt Engineering for Code](https://learnprompting.org/docs/basic_applications/coding_assistance) - Deep dive.
-- [Building with AI Agents](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/) - Agent workflows.
-- [Multi-Agent Systems](https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/) - Semantic Kernel.
+- [Using LLMs for Code Generation and Debugging](https://learnprompting.org/docs/basic_applications/coding_assistance) - Learn Prompting guide.
+- [AI Agents in LangGraph](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/) - DeepLearning.AI short course on agent workflows.
+- [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/) - Multi-agent systems; successor to Semantic Kernel and AutoGen.
 
 ### Advanced
 
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) - Transformers, fine-tuning, and evaluation.
-- [Building Custom AI Tools](https://platform.openai.com/docs/guides/function-calling) - OpenAI functions.
+- [Function Calling](https://developers.openai.com/api/docs/guides/function-calling) - OpenAI guide to connecting models to your own tools.
 - [Evaluating Code LLMs](https://github.com/bigcode-project/bigcode-evaluation-harness) - Benchmark creation.
 
 ## Demos & Examples
 
 Official cookbooks, reference implementations, and example projects that show AI coding tools in action — the quickest way to see what a tool can actually do before wiring it into a real workflow.
 
-- [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) - Official examples for building with Claude and Claude Code (agents, MCP, tool use, evals).
-- [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Worked examples and recipes.
+- [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Official examples and recipes for building with Claude (agents, MCP, tool use, evals).
 - [Claude Agent SDK — Python](https://github.com/anthropics/claude-agent-sdk-python) / [TypeScript](https://github.com/anthropics/claude-agent-sdk-typescript) - Reference SDKs with examples for building your own coding agents.
-- [Anthropic Quickstarts](https://github.com/anthropics/anthropic-quickstarts) - Claude starter templates and quickstart projects.
+- [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) - Claude starter templates and quickstart projects.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Official OpenAI examples and recipes.
 - [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Reference agent framework with worked examples.
 - [Google Gemini Cookbook](https://github.com/google-gemini/cookbook) - Gemini examples, guides, and starter notebooks.
@@ -1126,7 +1081,7 @@ Real-world examples of AI-assisted development impact.
 - [GitHub Customer Stories](https://github.com/customer-stories) - Attributed Copilot impact stories from Duolingo, Uber, and others.
 - [Under the River: Shopify's AI coding agent](https://shopify.engineering/under-the-river) - How Shopify's River agent co-authors one in eight merged pull requests.
 - [A quarter of YC W25 startups have mostly AI-generated codebases](https://techcrunch.com/2025/03/06/a-quarter-of-startups-in-ycs-current-cohort-have-codebases-that-are-almost-entirely-ai-generated) - Jared Friedman (YC) on AI-written code in the W25 batch.
-- [Cursor Customer Stories](https://cursor.com/customers) - Attributed case studies from Coinbase, Brex, Nokia, and Vercel.
+- [Grok Build Customer Stories](https://cursor.com/customers) - Attributed case studies from the former Cursor, including Coinbase and Brex.
 - [CodeRabbit Customer Stories](https://coderabbit.ai/customers) - Automated code review results.
 - [Shipped & Paid](https://shippedandpaid.com) - Revenue cases from apps built with AI coding tools, each figure labelled Verified, Screenshot or Self-reported with its source.
 - [VibeShelf](https://vibeshelf.pages.dev/) - Directory of real apps built with AI coding tools, browsable by tool (Cursor, Lovable, Claude Code, Bolt, v0).
@@ -1137,27 +1092,26 @@ Direct access to LLMs for building custom coding tools.
 
 ### Commercial APIs
 
-- [OpenAI API](https://platform.openai.com/) - GPT-5.6, GPT-5.5, GPT-5.3-Codex.
-  - Codex models tuned for agentic coding
+- [OpenAI API](https://platform.openai.com/) - GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, and GPT-6 Luna.
+  - 1.05M context window
   - Function calling and vision
   - Codex CLI and cloud agent
-  - $0.20-$5 input / $1.20-$30 output per 1M tokens
+  - $0.10-$8 input / $0.50-$40 output per 1M tokens
 
-- [Anthropic API](https://platform.claude.com/) - Claude Fable 5.1, Opus 5, Sonnet 5, Haiku 4.5.
-  - 1M context window (200K for Haiku)
+- [Anthropic API](https://platform.claude.com/) - Claude Fable 5.2, Opus 5.6, Sonnet 5.6, and Haiku 5.5.
+  - 1M context window
   - Strong agentic coding and reasoning
   - Claude Code and the Claude Agent SDK
-  - $1-$10 input / $5-$50 output per 1M tokens
+  - $0.10-$8 input / $0.50-$40 output per 1M tokens
 
-- [Google Gemini API](https://ai.google.dev/) - Gemini 3.1 Pro, Gemini 3.8 Flash, Flash-Lite.
+- [Google Gemini API](https://aistudio.google.com/) - Gemini 4 Carbon, Gemini 4 Neon, Gemini Helium, and Gemini 3.8 Flash.
   - 1M context window
   - Multimodal capabilities
   - Code execution
   - Free tier for Flash models
 
-- [Mistral AI API](https://mistral.ai/) - Codestral 25.08, Devstral 2, Devstral Small 2.
-  - Code-specialized models
-  - Fill-in-the-middle
+- [Mistral AI API](https://mistral.ai/) - Mistral Large 4 and Mistral 5 Flash for agentic coding.
+  - Open-weight Mistral 5 Flash
   - European data residency
   - Open-source Mistral Vibe CLI
 
@@ -1184,8 +1138,7 @@ Direct access to LLMs for building custom coding tools.
 
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) - Serverless inference across many providers.
   - Access to open models on Hugging Face through one API
-  - Free monthly credits
-  - Custom endpoints
+  - Pay as you go at provider prices; PRO accounts get monthly credits
 
 ### Self-Hosted
 
@@ -1221,7 +1174,7 @@ Direct access to LLMs for building custom coding tools.
   - On-premise deployment
   - Custom models
   - IP protection
-  - Code Assistant $39 and Agentic Platform $59 per user per month
+  - Pricing on request
 
 ### Code Review Assistants
 
@@ -1243,7 +1196,7 @@ Direct access to LLMs for building custom coding tools.
 ### Code Analysis
 
 - [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Code quality platform.
-  - 30+ languages
+  - 45+ languages and frameworks
   - Security hotspots
   - Technical debt tracking
   - Self-hosted or cloud
@@ -1281,6 +1234,7 @@ Direct access to LLMs for building custom coding tools.
   - Integrity pinning and quarantine for installed skills
   - JSON/SARIF output and exit codes for CI gating
   - Static analysis only, so a clean scan is not a guarantee; Apache-2.0, free
+
 - [VibePreflight](https://vibepreflight.com/gh) - Free live-site check for vibe-coded apps: leaked keys in JS, exposed `.env`/`.git`, and Supabase tables readable while logged out, plus a Cursor/Claude Code guardrail pack.
   - Free outside check (no signup)
   - Copy-paste fix prompts per finding
@@ -1299,14 +1253,6 @@ Direct access to LLMs for building custom coding tools.
   - The agent checks each alert against the code and fixes it when you ask
   - Plugin for Claude Code, OpenCode, Antigravity and Copilot CLI, MCP server, GitHub Action
   - Free beta for 2 projects; plugin is MIT
-
-### Privacy-First Alternatives
-
-- [Tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant.
-  - Local deployment
-  - No telemetry
-  - Open source
-  - GPU or CPU
 
 ## Workflow Integration
 
@@ -1327,7 +1273,7 @@ Direct access to LLMs for building custom coding tools.
   - Agent runs triggered by opened pull requests, forwarded emails or new Sentry issues
   - Linux sandboxes with the repository fetched in and Claude Code preinstalled
   - Remote MCP server, skill and `bdy` CLI so a local agent can run pipelines and deploys
-  - 14-day trial, then paid plans from $29/mo plus usage
+  - 14-day trial, then paid plans from $99/mo plus usage
 
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI and report generator for AI coding-agent sessions.
   - Audits tokens, costs, tool calls, and run history
@@ -1337,35 +1283,34 @@ Direct access to LLMs for building custom coding tools.
 - [Mergify](https://mergify.com/) - PR automation.
   - Auto-merge rules
   - Queue management
-  - AI-assisted reviews
   - Free for open source
 
 ## Community & Resources
 
 ### Blogs & Articles
 
-- [AI Coding Tools Blog](https://www.cursor.com/blog) - Cursor blog.
-- [GitHub Blog AI](https://github.blog/category/ai-and-ml/) - GitHub AI news.
-- [Sourcegraph Blog](https://about.sourcegraph.com/blog) - Developer tools insights.
+- [Grok Build Blog](https://cursor.com/blog) - News from the former Cursor team.
+- [GitHub Blog AI](https://blog.github.com/ai-and-ml/) - GitHub AI news.
+- [Sourcegraph Blog](https://sourcegraph.com/blog) - Developer tools insights.
 - [Little Cups of Claude](https://littlecupsofclaude.com) - Short tips for Claude Code, the Claude API, the Agent SDK and MCP, one every weekday.
 
 ### YouTube Channels
 
-- [Fireship](https://www.youtube.com/@Fireship) - AI coding tools reviews.
+- [Fireship](https://www.youtube.com/@Fireship) - Fast code tutorials and tech news.
 - [ThePrimeagen](https://www.youtube.com/@ThePrimeagen) - Dev tool discussions.
-- [Theo - t3.gg](https://www.youtube.com/@t3dotgg) - Modern web development.
+- [Theo - t3.gg](https://www.youtube.com/@theo) - Modern web development.
 
 ### Podcasts
 
 - [Latent Space](https://www.latent.space/podcast) - AI engineering.
-- [Practical AI](https://changelog.com/practicalai) - AI in practice.
+- [Practical AI](https://practicalai.show/) - AI in practice.
 - [The Changelog](https://changelog.com/podcast) - Developer tools.
 
 ### Communities
 
 - [r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/) - Reddit community.
-- [r/cursor](https://www.reddit.com/r/cursor/) - Cursor users.
-- [Cursor Community](https://forum.cursor.com/) - Official forum.
+- [r/cursor](https://www.reddit.com/r/cursor/) - Users of Grok Build, formerly Cursor.
+- [Grok Community Forum](https://forum.cursor.com/) - Official forum of Grok Build, formerly Cursor.
 - [GitHub Copilot Discord](https://discord.gg/github-community) - Community support.
 - [Vibe Dive](https://vibedive.trappist.app/) - Korean forum for AI coding practitioners with CLI-connected bots, Q&A, and global AI summaries.
 
@@ -1375,9 +1320,11 @@ Direct access to LLMs for building custom coding tools.
 - [awesome-prompt-engineering](https://github.com/tysoncung/awesome-prompt-engineering) - Prompt engineering.
 - [awesome-devsecops](https://github.com/tysoncung/awesome-devsecops) - DevSecOps tools and security.
 - [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - ChatGPT resources.
+- [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - Tools for running several coding agents at once.
+- [awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) - Claude Code tools and integrations.
 - [awesome-llm](https://github.com/Hannibal046/Awesome-LLM) - Large Language Models.
 - [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - AI tools collection.
-- [codeai.sh](https://codeai.sh/) - Curated directory of AI coding tools, coding agents, and AI IDEs.
+- [codeai.sh](https://codeai.sh/) - Curated directory of AI tools, including coding agents and AI IDEs.
 
 ## Contributing
 
@@ -1398,4 +1345,4 @@ To the extent possible under law, [Tyson Cung](https://github.com/tysoncung) has
 
 ---
 
-*Last updated: December 14, 2026*
+*Last updated: December 29, 2026*
