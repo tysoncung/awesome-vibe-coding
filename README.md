@@ -793,6 +793,7 @@ AI assistants for database queries, schema design, and data analysis.
 
 ## Productivity Tools
 
+- [Deallocated Objects](https://deallocatedobjects.com/?ref=awesome-vibe-coding-tysoncung) - Deallocated Objects is Jake Marsh's blog about building software: iOS and Mac development, design, Apple, AI agents and security. Posts from 2010 to today, with an Atom feed and Markdown copies.
 ### Code Organization
 
 - [Linear](https://linear.app/) - Issue tracking with AI features.
