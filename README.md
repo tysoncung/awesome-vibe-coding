@@ -1351,7 +1351,7 @@ Direct access to LLMs for building custom coding tools.
 - [awesome-devsecops](https://github.com/tysoncung/awesome-devsecops) - DevSecOps tools and security.
 - [awesome-chatgpt](https://github.com/humanloop/awesome-chatgpt) - ChatGPT resources.
 - [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) - Tools for running several coding agents at once.
-- [awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) - Claude Code tools and integrations.
+- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Claude Code tools and integrations.
 - [awesome-llm](https://github.com/Hannibal046/Awesome-LLM) - Large Language Models.
 - [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - AI tools collection.
 - [codeai.sh](https://codeai.sh/) - Curated directory of AI tools, including coding agents and AI IDEs.
