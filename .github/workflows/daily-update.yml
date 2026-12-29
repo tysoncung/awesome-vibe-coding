@@ -1,9 +1,9 @@
-name: Daily Update
+name: Weekly List Check
 
 on:
   schedule:
-    # Runs at 00:00 UTC every day
-    - cron: '0 0 * * *'
+    # Runs every Monday at 00:00 UTC
+    - cron: '0 0 * * 1'
   workflow_dispatch: # Allow manual trigger
 
 permissions:
@@ -13,7 +13,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    
+
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
@@ -21,46 +21,35 @@ jobs:
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
-        node-version: '20'
+        node-version: '22'
 
-    - name: Check and fix broken links
-      id: link-check
+    - name: Check links
       run: |
-        npx markdown-link-check README.md -c .github/link-check-config.json || echo "found_broken=true" >> $GITHUB_OUTPUT
+        npx --yes markdown-link-check README.md -c .github/link-check-config.json > links.txt 2>&1 || true
+        {
+          echo "Updates the entry count and the last-updated date."
+          echo
+          echo "### Links to check by hand"
+          echo
+          grep '✖' links.txt | sort -u || echo "None found."
+        } > "$RUNNER_TEMP/pr-body.md"
+        rm links.txt
 
-    - name: Update last updated date
+    - name: Update date and entry count
       run: |
         DATE=$(date +'%B %d, %Y')
-        # Add or update the last updated line
-        if grep -q "Last updated:" README.md; then
-          sed -i "s/^\*Last updated: .*\*$/*Last updated: $DATE*/" README.md
-        else
-          echo -e "\n---\n\n*Last updated: $DATE*" >> README.md
-        fi
-
-    - name: Count total tools
-      run: |
-        # Count all tool links (lines starting with "- [")
-        TOOL_COUNT=$(grep -c "^- \[" README.md || echo 0)
-        echo "Found $TOOL_COUNT tools"
-        
-        # Update the tool count in the header
-        sed -i "s/🔥 \*\*[0-9][0-9]*+ AI coding tools\*\*/🔥 **$TOOL_COUNT+ AI coding tools**/" README.md
+        sed -i "s/^\*Last updated: .*\*$/*Last updated: $DATE*/" README.md
+        # Count entries only, not the table of contents, community links or related lists
+        COUNT=$(awk '/^## AI Coding Assistants/{on=1} /^## Community & Resources/{on=0} on && /^- \[/' README.md | wc -l)
+        ROUNDED=$((COUNT / 10 * 10))
+        sed -i "s/🔥 \*\*[0-9]*+ AI coding tools and resources\*\*/🔥 **$ROUNDED+ AI coding tools and resources**/" README.md
 
     - name: Create Pull Request
       uses: peter-evans/create-pull-request@v7
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
-        commit-message: '🤖 Daily update'
-        title: '🤖 Daily automated update'
-        body: |
-          ## Daily Update
-          
-          This PR contains automated updates:
-          - ✅ Updated tool count
-          - ✅ Updated last modified date
-          - ✅ Checked for broken links
-          
-          Please review and merge if everything looks good!
+        commit-message: '🤖 Weekly list check'
+        title: '🤖 Weekly list check'
+        body-path: ${{ runner.temp }}/pr-body.md
         branch: daily-update
         delete-branch: true
