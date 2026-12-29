@@ -1129,6 +1129,11 @@ Direct access to LLMs for building custom coding tools.
 
 - [Vooqi API](https://vooqi.xyz/) - OpenAI-compatible multi-model API gateway.
   - Usage-based billing
+- [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: 500+ models from many providers, such as GLM, Kimi, Gemini and Claude, through one API key.
+  - Works with OpenAI-compatible coding tools by changing the base URL to `https://api.hopscotchlabs.ai/v1` and the key
+  - Model ids are pinned `provider/model`, for example `z-ai/glm-5.3`
+  - Also serves embedding models at `/v1/embeddings`, for example `cohere/embed-english-v3.0`
+  - Pay as you go from a $5 prepaid balance, no free tier
 
 ### Open Source Model Hosting
 
