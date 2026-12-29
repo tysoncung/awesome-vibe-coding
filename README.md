@@ -813,6 +813,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [DSH Explore](https://dshapp.ai/templates) - Prompt templates paired with playable examples for learning how to specify interactive web apps.
   - Adapt a game, a 3D scene or a dashboard by changing the sample inputs.
   - Compare the dashboard with its source data to check the generated totals.
+- [Claude_100](https://github.com/lsszz2100/Claude_100) - Open-source Claude Code handbook with 100 chapters, from first setup to advanced agent workflows; Korean edition with an English README, MIT license.
 
 ## Productivity Tools
 
