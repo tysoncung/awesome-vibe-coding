@@ -388,6 +388,7 @@ The future of coding is here - AI assistants that understand context, generate c
   - Hosted MCP: https://api.keenable.ai/mcp with an API key in `X-API-Key` (keyless option: https://api.keenable.ai/mcp-public, limited per IP)
   - Stdio bridge for other clients: `npx -y @keenable/mcp` ([MIT repo](https://github.com/keenableai/keenable-mcp))
   - Free key: 100,000 requests/month, then $4 per 1,000
+- [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
 ## AI Agents & Autonomous Coding
 
