@@ -712,6 +712,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Turns failures into eval datasets and runs them as a CI check on pull requests
   - Free plan with 100,000 events a month, Pro $499/month
 
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
+  - Browser steps compile to a lock file that you review and replay
+  - Local MCP server for coding agents, read-only until you allow writes and runs
+  - Free CLI, Apache-2.0; bring your own model for compiling steps
+
 ## AI Refactoring
 
 - [Sourcery](https://sourcery.ai/) - AI code reviewer for Python, TypeScript, Java, Go, Rust, and more.
