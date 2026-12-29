@@ -549,6 +549,11 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Steer local agents from web or mobile
   - Code and credentials stay local with zero token markup
   - Apache-2.0 open source ([GitHub](https://github.com/alookai/alook))
+- [Superagent](https://github.com/pungme/superagent-desktop) - Open-source desktop app that runs Claude Code, Codex and Antigravity agents in parallel.
+  - One Conductor chat splits a job across agents, each on its own git worktree and branch
+  - Built-in browser the agents drive to check their work; iOS Simulator pane on macOS only
+  - iPhone and iPad companion app over an end-to-end encrypted relay
+  - macOS (Apple Silicon), Windows in beta; free, MIT licensed, uses your existing agent logins
 
 ## Browser Automation & UI Agents
 
