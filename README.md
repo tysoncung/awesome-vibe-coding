@@ -1352,6 +1352,7 @@ Direct access to LLMs for building custom coding tools.
 - [awesome-llm](https://github.com/Hannibal046/Awesome-LLM) - Large Language Models.
 - [awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - AI tools collection.
 - [codeai.sh](https://codeai.sh/) - Curated directory of AI tools, including coding agents and AI IDEs.
+- [HarnessMap](https://harnessmap.dev/) - Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and status tracking.
 
 ## Contributing
 
