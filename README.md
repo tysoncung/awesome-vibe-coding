@@ -939,6 +939,11 @@ AI assistants for database queries, schema design, and data analysis.
   - Exposes safe scan and rebuildable-cache cleanup tools over MCP for Claude Code, Cursor, and Codex
   - Free & MIT open-source
 
+- [Lair](https://github.com/elitekid/lair) - Desktop app that runs your installed Codex, Claude Code, Grok, and Antigravity CLIs as side-by-side conversations.
+  - Conversations grouped by project, with split panes and git worktrees
+  - Command and file-change approvals with diffs
+  - Free and Apache-2.0, for macOS, Windows, and Linux, currently in beta
+
 ## Benchmarks & Evaluation
 
 ### Benchmark Datasets
