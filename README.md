@@ -599,6 +599,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Plain HTTP API and OpenAPI spec too
   - Free plan: 50 screenshots/month, no card
 
+- [TestMu Embody](https://www.testmuai.com/embody/) - Hosted MCP server that gives coding agents real phones, Macs, and Linux machines to use.
+  - Also leases iOS Simulators and Android emulators
+  - Agents see the screen, tap, type, and read device logs
+  - Each machine is wiped when its lease ends
+  - Free plan with 500 one-time credits; paid plans from $9/month
+
 ## AI Code Review & Analysis
 
 - [CodeRabbit](https://coderabbit.ai/) - AI code reviews for PRs.
