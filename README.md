@@ -960,6 +960,7 @@ AI assistants for database queries, schema design, and data analysis.
 - [Artificial Analysis](https://artificialanalysis.ai/) - Speed, price, and quality metrics, including a Coding Agent Index.
 - [VibeToolRank](https://vibetoolrank.com/) - Independent hands-on tests of AI coding tools, with scores, free-tier limits and the raw test write-ups.
 - [WhichAICoder](https://whichaicoder.com/) - Free guide with a top, runner-up, and budget pick per use case, a public scoring rubric, and dated price checks. Contains affiliate links.
+- [AI Coding CLI Limits & Versions Reference](https://lidnight.app/en/intel/ai-coding-cli-limits.html) - Primary-source comparison of 10 AI coding CLIs with latest official release links, verified default models, usage-limit controls, and API caching rules.
 
 **Key Metrics to Compare:**
 - Pass@1, Pass@10 (success rates)
