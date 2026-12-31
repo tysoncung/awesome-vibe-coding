@@ -1109,6 +1109,7 @@ Real-world examples of AI-assisted development impact.
 - [CodeRabbit Customer Stories](https://coderabbit.ai/customers) - Automated code review results.
 - [Shipped & Paid](https://shippedandpaid.com) - Revenue cases from apps built with AI coding tools, each figure labelled Verified, Screenshot or Self-reported with its source.
 - [VibeShelf](https://vibeshelf.pages.dev/) - Directory of real apps built with AI coding tools, browsable by tool (Cursor, Lovable, Claude Code, Bolt, v0).
+- [100 AI Games](https://100aigames.com) - Curated directory of free browser games built with AI tools like Claude, Cursor and Codex.
 
 ## Model Providers & APIs
 
