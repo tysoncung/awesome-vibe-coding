@@ -377,6 +377,11 @@ The future of coding is here - AI assistants that understand context, generate c
 
 - [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
+- [SpriteAI MCP Server](https://spriteai.io/agents) - Gives coding agents a way to generate character animation frames and read the timing data for a game import script.
+  - Connects to Claude Code, Cursor and Codex over Streamable HTTP
+  - Returns a sprite sheet and animation metadata that the client can use to write engine import code
+  - Exposes a cost estimate before generation and a sample pack for testing the import without spending credits
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
