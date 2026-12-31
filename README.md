@@ -1044,6 +1044,12 @@ Tools for searching code semantically, finding examples, and discovering pattern
   - Regular expression support
   - Symbol search
 
+- [Crawler](https://gitlab.com/YKupriyanov/Crawler) - Code recon for AI agents: a folder map, one method or exact lines instead of whole files.
+  - One read-only MCP tool or a plain command, also installs as a Claude Code plugin
+  - Usually answers in under 10 ms, with 9-14x less text to read
+  - 100 lookups on Claude Opus 5.5 cost $1.60 instead of $12.51, benchmark script in the repo
+  - Open source (GPLv3), for macOS on Apple Silicon
+
 ## AI-Powered IDE Extensions
 
 Extensions and plugins that enhance your coding environment with AI capabilities.
