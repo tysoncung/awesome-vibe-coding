@@ -542,6 +542,7 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - TSK-Auto picks a model for each request, or bring your own key (BYOK)
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
   - On every Taskade plan, Free included
+- [back2vibing](https://back2vibing.builtby.win/) - Native macOS app that alerts you when Claude Code, Codex and other agents finish or need approval, and jumps to the exact terminal/tmux pane. Freemium (free tier; $19 one-time for the full app).
 
 - [Alook](https://alook.ai/) - Open-source multiplayer team chat for local coding agents.
   - Connect local Claude Code, Codex, OpenCode, and Cursor into shared channels
