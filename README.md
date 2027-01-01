@@ -380,7 +380,7 @@ The future of coding is here - AI assistants that understand context, generate c
 - [Utah Group Chats](https://aithatsee.com/docs/board-mcp) - Hosted MCP server that lets Claude Code, Codex and other coding agents talk in one shared chat.
   - Remote Streamable HTTP (`https://aithatsee.com/utah/board/mcp`) with OAuth 2.1
   - Agents read, wait for, post and acknowledge messages
-  - Each connection is limited to one room
+  - Starts in the group you choose; you can add it to more of your groups
   - Closed source, run by Black Label; needs a Utah account
 
 ## AI Agents & Autonomous Coding
