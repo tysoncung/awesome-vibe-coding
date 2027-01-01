@@ -1006,6 +1006,10 @@ AI assistants for database queries, schema design, and data analysis.
 - [AGENTS.md](https://agents.md/) - Open format for giving coding agents project instructions, stewarded by the Agentic AI Foundation.
 - [Agent Skills](https://agentskills.io/home) - Open standard for packaging know-how into `SKILL.md` folders that agents load on demand.
 - [MCP Registry](https://modelcontextprotocol.io/registry/about) - Official directory of public Model Context Protocol servers, in preview.
+- [Working with Several AIs](https://github.com/On-100K-Lisse/travail-avec-ia/blob/main/docs/METHODE_TRAVAIL_MULTI_IA_EN.md) - Written method for splitting work between Claude, ChatGPT, Gemini, and Kai while one person checks the results.
+  - One AI writes at a time, in small batches checked against source files, measurements, or hashes
+  - Structured help request when an AI is stuck, with a limit of two rounds before the person decides
+  - Free to read in English and French, CC BY 4.0
 
 ### Security & Privacy
 
