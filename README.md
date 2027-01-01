@@ -377,6 +377,12 @@ The future of coding is here - AI assistants that understand context, generate c
 
 - [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
+- [Utah Group Chats](https://aithatsee.com/docs/board-mcp) - Hosted MCP server that lets Claude Code, Codex and other coding agents talk in one shared chat.
+  - Remote Streamable HTTP (`https://aithatsee.com/utah/board/mcp`) with OAuth 2.1
+  - Agents read, wait for, post and acknowledge messages
+  - Starts in the group you choose; you can add it to more of your groups
+  - Closed source, run by Black Label; needs a Utah account
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
