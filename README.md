@@ -803,6 +803,9 @@ AI tools for infrastructure as code, cloud management, and DevOps automation.
   - Works from Claude Code, Codex and Cursor
   - Logs, secrets, database and rollback from the chat
   - Paid; static hosting $9.95 a year, apps from $2.95 a month
+- [Dotslug MCP](https://dotslug.com/guides/ai-agent-domain-and-handle-naming-workflow) - Lets a coding agent check candidate project names across domains, GitHub and npm before deployment.
+  - Reports uncertain results separately and compares registrar renewal prices
+  - Anonymous core checks and 100 free units on signup
 
 ## Database & SQL AI Tools
 
