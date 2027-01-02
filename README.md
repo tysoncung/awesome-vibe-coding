@@ -287,6 +287,7 @@ The future of coding is here - AI assistants that understand context, generate c
 ### Specialized Tools
 
 - [v0 by Vercel](https://v0.app/) - Generate UI and full-stack apps from text.
+- [persona-pack](https://github.com/Artificial-Persona/persona-pack) - MIT-licensed CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex without drift.
   - React/Next.js components
   - Tailwind CSS
   - Interactive preview
