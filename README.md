@@ -661,6 +661,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - MCP server for agent integration
   - Free and open source (ISC)
 
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) - Estimates whether source code was AI-generated, built for teachers reviewing student submissions.
+  - Free single-file checks in the browser; batch ZIP analysis up to 50 files
+  - Per-file AI-likelihood scores with PDF/CSV report export
+  - Freemium; Pro plan for heavier classroom use
+
 ## AI Debugging & Error Fixing
 
 - [Runheed](https://runheed.com/) - Error tracking with a remote MCP server: Claude Code, Cursor and Codex read production errors with stack traces, fix them and mark them resolved. Paid, 7-day trial.
