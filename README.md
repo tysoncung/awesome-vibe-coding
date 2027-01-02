@@ -377,6 +377,10 @@ The future of coding is here - AI assistants that understand context, generate c
 
 - [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client that sets up a local Claude Code environment in one click; users sign in with their own Anthropic account, and no account or API endpoint is provided.
 
+- [Magic UI MCP](https://github.com/magicuidesign/mcp) - Lets a coding agent look up React components in the Magic UI registry.
+  - Returns source code, CSS, examples and install commands.
+  - Runs locally with Node.js 22 or later.
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
